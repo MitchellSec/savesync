@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/icon-192.png" width="96" alt="Ícone do SaveSync" />
+  <img src="https://savevault-six.vercel.app/icon-192.png" width="96" alt="Ícone do SaveSync" />
 </p>
 
 <h1 align="center">SaveSync</h1>
@@ -10,7 +10,7 @@
   <a href="https://savevault-six.vercel.app"><strong>Abrir o app</strong></a>
 </p>
 
-![Tela de login do SaveSync: o nome do app desenhado como um código de barras sendo lido](prints/01-login.png)
+![Tela de login do SaveSync: o nome do app desenhado como um código de barras sendo lido](https://savevault-six.vercel.app/prints/01-login.png)
 
 ## O problema
 
@@ -30,7 +30,7 @@ Todas as imagens ficam na pasta [`prints/`](prints).
 
 **Biblioteca**: cada jogo com a capa e o histórico de backups em código de barras.
 
-![Biblioteca com capas de jogos e o histórico de backups de cada um em código de barras](prints/02-biblioteca.png)
+![Biblioteca com capas de jogos e o histórico de backups de cada um em código de barras](https://savevault-six.vercel.app/prints/02-biblioteca.png)
 
 <table>
   <tr>
@@ -44,14 +44,14 @@ Todas as imagens ficam na pasta [`prints/`](prints).
     </td>
   </tr>
   <tr>
-    <td><img src="prints/03-pagina-do-jogo.png" alt="Página do jogo Hades com o histórico em código de barras e o botão Sugestões aberto" /></td>
-    <td><img src="prints/04-catalogo.png" alt="Aba Catálogo em Configurações mostrando a pasta de saves de um jogo" /></td>
+    <td><img src="https://savevault-six.vercel.app/prints/03-pagina-do-jogo.png" alt="Página do jogo Hades com o histórico em código de barras e o botão Sugestões aberto" /></td>
+    <td><img src="https://savevault-six.vercel.app/prints/04-catalogo.png" alt="Aba Catálogo em Configurações mostrando a pasta de saves de um jogo" /></td>
   </tr>
 </table>
 
 <p align="center">
   <strong>No celular</strong><br />
-  <img src="prints/05-login-celular.png" width="300" alt="Tela de login do SaveSync no celular" />
+  <img src="https://savevault-six.vercel.app/prints/05-login-celular.png" width="300" alt="Tela de login do SaveSync no celular" />
 </p>
 
 <sub>Os prints da biblioteca, da página do jogo e do catálogo são da interface real com uma biblioteca de demonstração. As capas pertencem aos respectivos estúdios e editoras.</sub>
