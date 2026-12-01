@@ -1,0 +1,11 @@
+node_modules
+dist
+reference-build
+graphify-out
+.impeccable
+.claude
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+previa-visual

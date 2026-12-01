@@ -1,0 +1,3093 @@
+{
+ "550": {
+  "source": "https://www.pcgamingwiki.com/wiki/Left_4_Dead_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/550/remote"
+   }
+  ]
+ },
+ "2280": {
+  "source": "https://steamdb.info/app/2280/ufs/",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Nightdive Studios/DOOM/saves"
+   }
+  ]
+ },
+ "3590": {
+  "source": "https://www.pcgamingwiki.com/wiki/Plants_vs._Zombies#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%PROGRAMDATA%/PopCap Games/PlantsVsZombies/userdata"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/3590/remote"
+   }
+  ]
+ },
+ "4000": {
+  "source": "https://www.pcgamingwiki.com/wiki/Garry%27s_Mod#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/garrysmod/saves"
+   }
+  ]
+ },
+ "10180": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players/save"
+   },
+   {
+    "hint": "Pasta do jogo/players/settings_c.zip.iw4"
+   },
+   {
+    "hint": "Pasta do jogo/players/settings_s.zip.iw4"
+   }
+  ]
+ },
+ "12210": {
+  "source": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_IV#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Rockstar Games/GTA IV/savegames/<ID do perfil>"
+   },
+   {
+    "hint": "Documentos/Rockstar Games/GTA IV/Profiles/<ID do perfil>"
+   }
+  ]
+ },
+ "19680": {
+  "source": "https://www.pcgamingwiki.com/wiki/Alice%3A_Madness_Returns#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Alice Madness Returns/AliceGame/CheckPoint"
+   }
+  ]
+ },
+ "22320": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Elder_Scrolls_III%3A_Morrowind#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/Saves"
+   }
+  ]
+ },
+ "22330": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Elder_Scrolls_IV%3A_Oblivion#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Oblivion/Saves"
+   }
+  ]
+ },
+ "22370": {
+  "source": "https://www.pcgamingwiki.com/wiki/Fallout_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Fallout3/Saves"
+   }
+  ]
+ },
+ "22380": {
+  "source": "https://www.pcgamingwiki.com/wiki/Fallout%3A_New_Vegas#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FalloutNV/Saves"
+   },
+   {
+    "hint": "Documentos/My Games/FalloutNV_Epic/Saves (Epic Games)"
+   }
+  ]
+ },
+ "35140": {
+  "source": "https://www.pcgamingwiki.com/wiki/Batman%3A_Arkham_Asylum#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Eidos/Batman Arkham Asylum/SaveData"
+   },
+   {
+    "hint": "Documentos/Square Enix/Batman Arkham Asylum GOTY/SaveData"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/35140/remote"
+   }
+  ]
+ },
+ "42680": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players2/save"
+   },
+   {
+    "hint": "Pasta do jogo/players2/settings_c.zip.iw5"
+   },
+   {
+    "hint": "Pasta do jogo/players2/settings_s.zip.iw5"
+   }
+  ]
+ },
+ "45760": {
+  "source": "https://www.pcgamingwiki.com/wiki/Super_Street_Fighter_IV%3A_Arcade_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/45760/remote/CAPCOM/SUPERSTREETFIGHTERIV"
+   }
+  ]
+ },
+ "47890": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Sims_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Electronic Arts/The Sims 3/Saves"
+   }
+  ]
+ },
+ "200260": {
+  "source": "https://www.pcgamingwiki.com/wiki/Batman%3A_Arkham_City#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/WB Games/Batman Arkham City GOTY/SaveData"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/200260"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/57400"
+   }
+  ]
+ },
+ "201810": {
+  "source": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_The_New_Order#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/MachineGames/Wolfenstein The New Order/base/savegame"
+   }
+  ]
+ },
+ "202970": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players/hardware*.chp"
+   },
+   {
+    "hint": "Pasta do jogo/players/savegame.foo"
+   },
+   {
+    "hint": "Pasta do jogo/players/savegame.svg"
+   },
+   {
+    "hint": "Pasta do jogo/players/user_*.cgp"
+   }
+  ]
+ },
+ "204100": {
+  "source": "https://www.pcgamingwiki.com/wiki/Max_Payne_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Rockstar Games/Max Payne 3/Profiles/<ID do perfil>"
+   }
+  ]
+ },
+ "205100": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dishonored#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Dishonored/DishonoredGame/SaveData"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/205100/remote"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/217980"
+   }
+  ]
+ },
+ "208650": {
+  "source": "https://www.pcgamingwiki.com/wiki/Batman%3A_Arkham_Knight#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/BMGame/SaveData"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/WarnerBros.Interactive.7b0450f1-4a73-4eb9-b96a-e8f_ktmk1xygcecda/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/208650"
+   }
+  ]
+ },
+ "209000": {
+  "source": "https://www.pcgamingwiki.com/wiki/Batman%3A_Arkham_Origins#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/WB Games/Batman Arkham Origins/SaveData"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/209000"
+   }
+  ]
+ },
+ "209160": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Ghosts#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players2"
+   }
+  ]
+ },
+ "213670": {
+  "source": "https://www.pcgamingwiki.com/wiki/South_Park%3A_The_Stick_of_Truth#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/South Park - The Stick of Truth/save"
+   },
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/3584"
+   }
+  ]
+ },
+ "214950": {
+  "source": "https://www.pcgamingwiki.com/wiki/Total_War%3A_Rome_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Rome2/save_games"
+   }
+  ]
+ },
+ "218620": {
+  "source": "https://www.pcgamingwiki.com/wiki/Payday_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/PAYDAY 2/saves/<ID do perfil>"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/218620/remote"
+   }
+  ]
+ },
+ "219150": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hotline_Miami#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/HotlineMiami/SaveData.sav"
+   }
+  ]
+ },
+ "219990": {
+  "source": "https://www.pcgamingwiki.com/wiki/Grim_Dawn#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Grim Dawn/save"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/219990/remote/save"
+   }
+  ]
+ },
+ "220240": {
+  "source": "https://www.pcgamingwiki.com/wiki/Far_Cry_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/46"
+   }
+  ]
+ },
+ "225540": {
+  "source": "https://www.pcgamingwiki.com/wiki/Just_Cause_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Square Enix/Just Cause 3/Saves/<ID do perfil>"
+   }
+  ]
+ },
+ "233450": {
+  "source": "https://www.pcgamingwiki.com/wiki/Prison_Architect#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Introversion/Prison Architect"
+   }
+  ]
+ },
+ "234140": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mad_Max#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/WB Games/Mad Max/Backup Saves/GameSave*.sav (Steam)"
+   },
+   {
+    "hint": "Documentos/WB Games/Mad Max/Saves/GameSave*.sav"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/234140/remote"
+   }
+  ]
+ },
+ "236850": {
+  "source": "https://www.pcgamingwiki.com/wiki/Europa_Universalis_IV#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Paradox Interactive/Europa Universalis IV"
+   }
+  ]
+ },
+ "241930": {
+  "source": "https://www.pcgamingwiki.com/wiki/Middle-earth%3A_Shadow_of_Mordor#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/WB Games/Shadow of Mordor/Saves/GameData.sav (GOG)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/241930/remote/gamedata.sav"
+   }
+  ]
+ },
+ "242760": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Forest#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/SKS/TheForest"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/242760/remote"
+   }
+  ]
+ },
+ "244210": {
+  "source": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Assetto Corsa"
+   }
+  ]
+ },
+ "249130": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Marvel_Super_Heroes#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/249130/remote/savedgames"
+   }
+  ]
+ },
+ "250900": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Binding_of_Isaac%3A_Rebirth#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Binding of Isaac Afterbirth"
+   },
+   {
+    "hint": "Documentos/My Games/Binding of Isaac Afterbirth+"
+   },
+   {
+    "hint": "Documentos/My Games/Binding of Isaac Rebirth"
+   },
+   {
+    "hint": "Documentos/My Games/Binding of Isaac Repentance"
+   },
+   {
+    "hint": "Documentos/My Games/Binding of Isaac Repentance (Galaxy) (GOG)"
+   },
+   {
+    "hint": "Documentos/My Games/Binding of Isaac Repentance+"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/250900/remote"
+   }
+  ]
+ },
+ "255710": {
+  "source": "https://www.pcgamingwiki.com/wiki/Cities%3A_Skylines#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Colossal Order/Cities_Skylines/Saves"
+   }
+  ]
+ },
+ "261570": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ori_and_the_Blind_Forest#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Ori and the Blind Forest/saveFile*.sav"
+   }
+  ]
+ },
+ "262060": {
+  "source": "https://steamcommunity.com/app/262060/discussions/1/620713633864414470/",
+  "locations": [
+   {
+    "hint": "Documentos/Darkest (versões antigas)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/262060/remote"
+   }
+  ]
+ },
+ "266410": {
+  "source": "https://www.pcgamingwiki.com/wiki/IRacing#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/iRacing"
+   }
+  ]
+ },
+ "268050": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Evil_Within#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/TangoGameworks/The Evil Within/base/savegame"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/BethesdaSoftworks.TheEvilWithin-PC_3275kfvn8vcwc/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "268910": {
+  "source": "https://www.pcgamingwiki.com/wiki/Cuphead#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Cuphead"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Studio MDHR/Cuphead"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/StudioMDHR.20872A364DAA1_tm1s6a95559gt/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/268910"
+   }
+  ]
+ },
+ "270880": {
+  "source": "https://www.pcgamingwiki.com/wiki/American_Truck_Simulator#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/American Truck Simulator/profiles"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/270880/remote/profiles/<ID do perfil>/save"
+   }
+  ]
+ },
+ "274170": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hotline_Miami_2%3A_Wrong_Number#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/HotlineMiami2/savedata.vfs"
+   }
+  ]
+ },
+ "281990": {
+  "source": "https://www.pcgamingwiki.com/wiki/Stellaris#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Paradox Interactive/Stellaris"
+   },
+   {
+    "hint": "Documentos/Paradox Interactive/Stellaris GamePass/save games (Microsoft Store)"
+   }
+  ]
+ },
+ "284160": {
+  "source": "https://support.beamng.com/drive/pc/technical/user-data/userfolder/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/BeamNG/BeamNG.drive/current"
+   }
+  ]
+ },
+ "285900": {
+  "source": "https://www.pcgamingwiki.com/wiki/Gang_Beasts#Save_game_data_location",
+  "note": "O caminho de um save local do Windows ainda precisa de confirmação."
+ },
+ "289070": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sid_Meier%27s_Civilization_VI#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Sid Meier's Civilization VI (Epic)/Saves (Epic Games)"
+   },
+   {
+    "hint": "Documentos/My Games/Sid Meier's Civilization VI/Saves"
+   }
+  ]
+ },
+ "292730": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Infinite_Warfare#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players2/savegame.svg (Steam)"
+   },
+   {
+    "hint": "Pasta do jogo/players2/settings.zip.iw7 (Steam)"
+   },
+   {
+    "hint": "Pasta do jogo/players2/upshd.dat (Steam)"
+   }
+  ]
+ },
+ "298110": {
+  "source": "https://www.pcgamingwiki.com/wiki/Far_Cry_4#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/420"
+   },
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/856"
+   },
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/971"
+   }
+  ]
+ },
+ "304390": {
+  "source": "https://www.ubisoft.com/en-ca/game/for-honor/news-updates/3QO3z31NYVQ0uCADpMCOUq/crossprogression-faq",
+  "note": "O progresso fica na conta Ubisoft."
+ },
+ "306130": {
+  "source": "https://help.elderscrollsonline.com/app/answers/detail/a_id/25622/",
+  "note": "Os personagens ficam vinculados à conta do jogo."
+ },
+ "307690": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sleeping_Dogs%3A_Definitive_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/data/HK Autosave*"
+   },
+   {
+    "hint": "Pasta do jogo/data/HK GameSlot*"
+   },
+   {
+    "hint": "Pasta do jogo/Save (GOG)"
+   }
+  ]
+ },
+ "307780": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mortal_Kombat_X#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/307780/remote/user"
+   }
+  ]
+ },
+ "311210": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_III#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players"
+   }
+  ]
+ },
+ "313690": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Batman_3%3A_Beyond_Gotham#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Warner Bros. Interactive Entertainment/LEGO Batman 3 Beyond Gotham/SavedGames"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/313690/remote/savedgames"
+   }
+  ]
+ },
+ "315210": {
+  "source": "https://steamdb.info/app/315210/ufs/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Suicide Squad - Kill the Justice League/Saved/SaveGames/OfflineSaves"
+   }
+  ]
+ },
+ "322330": {
+  "source": "https://www.pcgamingwiki.com/wiki/Don%27t_Starve_Together#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Klei/DoNotStarveTogether/<ID do perfil>"
+   },
+   {
+    "hint": "Documentos/Klei/DoNotStarveTogether/client_save"
+   },
+   {
+    "hint": "Documentos/Klei/DoNotStarveTogether/save"
+   }
+  ]
+ },
+ "335300": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dark_Souls_II%3A_Scholar_of_the_First_Sin#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/DarkSoulsII/<ID do perfil>/DS2SOFS0000.sl2"
+   }
+  ]
+ },
+ "346110": {
+  "source": "https://www.pcgamingwiki.com/wiki/ARK%3A_Survival_Evolved#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/ShooterGame/Saved/SavedArksLocal"
+   }
+  ]
+ },
+ "349040": {
+  "source": "https://steamcommunity.com/app/349040/discussions/0/405691147595818329/",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/349040/remote"
+   }
+  ]
+ },
+ "352400": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Jurassic_World#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/352400"
+   }
+  ]
+ },
+ "356190": {
+  "source": "https://www.pcgamingwiki.com/wiki/Middle-earth%3A_Shadow_of_War#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/WB Games/Shadow of War/<ID do perfil>_ShadowOfWar.sav"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/6DA520A3.1673586F56C6C_ykvmsk3s73586/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/356190/remote"
+   }
+  ]
+ },
+ "359320": {
+  "source": "https://customersupport.frontier.co.uk/hc/en-us/articles/25578079038236-Commander-Migrations-and-Transfers",
+  "note": "O progresso do comandante é associado à conta Frontier."
+ },
+ "360430": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mafia_III#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/2K Games/Mafia III/Data/<ID do perfil>/gamesaves/default/aslot/*.sav"
+   }
+  ]
+ },
+ "362890": {
+  "source": "https://www.pcgamingwiki.com/wiki/Black_Mesa#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/bms/save (Steam)"
+   }
+  ]
+ },
+ "365590": {
+  "source": "https://www.pcgamingwiki.com/wiki/Tom_Clancy%27s_The_Division#Save_game_data_location",
+  "note": "O caminho de um save local do Windows ainda precisa de confirmação."
+ },
+ "367520": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hollow_Knight#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Team Cherry/Hollow Knight/*.bak"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Team Cherry/Hollow Knight/*.dat"
+   },
+   {
+    "hint": "%PROGRAMDATA%/Packages/TeamCherry.15373CD61C66B_y4jvztpgccj42/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "371660": {
+  "source": "https://www.pcgamingwiki.com/wiki/Far_Cry_Primal#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/2010"
+   }
+  ]
+ },
+ "373420": {
+  "source": "https://www.pcgamingwiki.com/wiki/Divinity%3A_Original_Sin_-_Enhanced_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Larian Studios/Divinity Original Sin Enhanced Edition/PlayerProfiles"
+   }
+  ]
+ },
+ "374320": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dark_Souls_III#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/DarkSoulsIII/<ID do perfil>"
+   }
+  ]
+ },
+ "377160": {
+  "source": "https://www.pcgamingwiki.com/wiki/Fallout_4#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Fallout4/Saves"
+   }
+  ]
+ },
+ "379430": {
+  "source": "https://www.pcgamingwiki.com/wiki/Kingdom_Come%3A_Deliverance#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/kingdomcome/saves"
+   }
+  ]
+ },
+ "379720": {
+  "source": "https://www.pcgamingwiki.com/wiki/Doom_%282016%29#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/id Software/DOOM/base/savegame"
+   },
+   {
+    "hint": "%USERPROFILE%/Saved Games/id Software/DOOM/base/savegame.user"
+   }
+  ]
+ },
+ "394360": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hearts_of_Iron_IV#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Paradox Interactive/Hearts of Iron IV/save games"
+   }
+  ]
+ },
+ "403640": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dishonored_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Arkane Studios/dishonored2/base/savegame"
+   }
+  ]
+ },
+ "405310": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Marvel%27s_Avengers#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/405310/remote/savedgames"
+   }
+  ]
+ },
+ "412020": {
+  "source": "https://www.pcgamingwiki.com/wiki/Metro_Exodus#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/metro exodus"
+   },
+   {
+    "hint": "Pasta do jogo/saved_games (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/DeepSilver.ProjectWindfall_hmv7qcest37me/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "424840": {
+  "source": "https://www.pcgamingwiki.com/wiki/Little_Nightmares#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/Atlas/Saved/SaveGames/*_SaveSlot*.sav"
+   },
+   {
+    "hint": "Pasta do jogo/Atlas/Saved/SaveGames/*_UserMeta.sav"
+   }
+  ]
+ },
+ "440900": {
+  "source": "https://www.pcgamingwiki.com/wiki/Conan_Exiles#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/ConanSandbox/Saved/*.db"
+   }
+  ]
+ },
+ "447040": {
+  "source": "https://www.pcgamingwiki.com/wiki/Watch_Dogs_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/2688"
+   }
+  ]
+ },
+ "457140": {
+  "source": "https://www.pcgamingwiki.com/wiki/Oxygen_Not_Included#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Klei/OxygenNotIncluded/cloud_save_files/<ID do perfil> (Steam)"
+   },
+   {
+    "hint": "Documentos/Klei/OxygenNotIncluded/save_files"
+   }
+  ]
+ },
+ "460790": {
+  "source": "https://www.pcgamingwiki.com/wiki/Bayonetta#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/460790"
+   }
+  ]
+ },
+ "460930": {
+  "source": "https://www.pcgamingwiki.com/wiki/Tom_Clancy%27s_Ghost_Recon_Wildlands#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/1771"
+   }
+  ]
+ },
+ "474960": {
+  "source": "https://www.pcgamingwiki.com/wiki/Quantum_Break#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/QuantumBreak (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.QuantumBreak_8wekyb3d8bbwe/LocalState/LSAO (Microsoft Store)"
+   }
+  ]
+ },
+ "476600": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_WWII#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/players2/savegame.svg"
+   },
+   {
+    "hint": "Pasta do jogo/players2/settings_c.zip.s2"
+   },
+   {
+    "hint": "Pasta do jogo/players2/settings_m.zip.s2"
+   },
+   {
+    "hint": "Pasta do jogo/players2/settings_s.zip.s2"
+   },
+   {
+    "hint": "Pasta do jogo/players2/system_config.cfg"
+   },
+   {
+    "hint": "Pasta do jogo/players2/system_config_mp.cfg"
+   }
+  ]
+ },
+ "488790": {
+  "source": "https://www.pcgamingwiki.com/wiki/South_Park%3A_The_Fractured_but_Whole#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/4502"
+   }
+  ]
+ },
+ "489830": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Elder_Scrolls_V%3A_Skyrim_Special_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Skyrim Special Edition GOG/Saves (GOG)"
+   },
+   {
+    "hint": "Documentos/My Games/Skyrim Special Edition/Saves (Steam)"
+   }
+  ]
+ },
+ "504230": {
+  "source": "https://www.pcgamingwiki.com/wiki/Celeste#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/Saves/*.celeste"
+   },
+   {
+    "hint": "Pasta do jogo/Saves/debug.celeste"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/MattMakesGamesInc.Celeste_79daxvg0dq3v6/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "524220": {
+  "source": "https://www.pcgamingwiki.com/wiki/NieR%3A_Automata#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/NieR_Automata (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/39EA002F.NieRAutomataPC_n746a19ndrrjg/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "526870": {
+  "source": "https://www.pcgamingwiki.com/wiki/Satisfactory#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/FactoryGame/Saved/SaveGames"
+   }
+  ]
+ },
+ "527430": {
+  "source": "https://steamdb.info/app/527430/ufs/",
+  "locations": [
+   {
+    "hint": "Documentos/NeocoreGames/Warhammer Martyr/<ID do perfil>/Save"
+   }
+  ]
+ },
+ "532790": {
+  "source": "https://www.pcgamingwiki.com/wiki/Vampire%3A_The_Masquerade_-_Bloodlines_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Bloodlines2/GOG/Saved/SaveGames/*.sav (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Bloodlines2/Steam/Saved/SaveGames/*.sav (Steam)"
+   },
+   {
+    "hint": "Pasta do jogo/Bloodlines2/Saved/SaveGames/*.sav"
+   }
+  ]
+ },
+ "553850": {
+  "source": "https://www.pcgamingwiki.com/wiki/Helldivers_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Arrowhead/Helldivers2/saves"
+   }
+  ]
+ },
+ "594570": {
+  "source": "https://www.pcgamingwiki.com/wiki/Total_War%3A_Warhammer_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer2/EOS/save_games (Epic Games)"
+   },
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer2/EOS/save_games_multiplayer (Epic Games)"
+   },
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer2/save_games"
+   },
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer2/save_games_multiplayer"
+   }
+  ]
+ },
+ "595520": {
+  "source": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_XII%3A_The_Zodiac_Age#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY XII THE ZODIAC AGE"
+   },
+   {
+    "hint": "Documentos/My Games/MS-Store FINAL FANTASY XII THE ZODIAC AGE (Microsoft Store)"
+   }
+  ]
+ },
+ "601150": {
+  "source": "https://www.pcgamingwiki.com/wiki/Devil_May_Cry_5#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/601150/remote/win64_save/*.bin"
+   }
+  ]
+ },
+ "611670": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Elder_Scrolls_V%3A_Skyrim_VR#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Skyrim VR/Saves"
+   }
+  ]
+ },
+ "612880": {
+  "source": "https://www.pcgamingwiki.com/wiki/Wolfenstein_II%3A_The_New_Colossus#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/MachineGames/Wolfenstein II The New Colossus/base/savegame.user"
+   }
+  ]
+ },
+ "613830": {
+  "source": "https://www.pcgamingwiki.com/wiki/Chrono_Trigger#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Chrono Trigger"
+   }
+  ]
+ },
+ "614570": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dishonored%3A_Death_of_the_Outsider#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Arkane Studios/Dishonored_DO/<ID do perfil>/base/savegame (Epic Games)"
+   },
+   {
+    "hint": "%USERPROFILE%/Saved Games/Arkane Studios/Dishonored_DO/base/savegame"
+   }
+  ]
+ },
+ "627270": {
+  "source": "https://www.pcgamingwiki.com/wiki/Injustice_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/627270/remote"
+   }
+  ]
+ },
+ "631510": {
+  "source": "https://www.pcgamingwiki.com/wiki/Devil_May_Cry_HD_Collection#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/GOG.com/Galaxy/Applications/58418848926304357/Storage/Shared/Files (GOG)"
+   },
+   {
+    "hint": "Documentos/My Games/Devil May Cry HD Collection"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/631510/remote"
+   }
+  ]
+ },
+ "632360": {
+  "source": "https://www.pcgamingwiki.com/wiki/Risk_of_Rain_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/632360/remote/UserProfiles"
+   }
+  ]
+ },
+ "637650": {
+  "source": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_XV#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY XV/Origin/savestorage"
+   },
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY XV/Steam/<ID do perfil>/savestorage (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/39EA002F.FINALFANTASYXVforPC_n746a19ndrrjg/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/637650/remote"
+   }
+  ]
+ },
+ "641990": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Escapists_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Team 17 Digital ltd_/The Escapists 2/Saves"
+   }
+  ]
+ },
+ "646910": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Crew_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/The Crew 2/Save"
+   }
+  ]
+ },
+ "647830": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Marvel_Super_Heroes_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Warner Bros. Interactive Entertainment/LEGO Marvel Super Heroes 2/SAVEDGAMES"
+   }
+  ]
+ },
+ "648800": {
+  "source": "https://www.pcgamingwiki.com/wiki/Raft#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Redbeet Interactive/Raft/User/User_<ID do perfil>/Player/RGD_Users.rgd (Steam)"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Redbeet Interactive/Raft/User/User_<ID do perfil>/World/*/*/*.rgd (Steam)"
+   }
+  ]
+ },
+ "668580": {
+  "source": "https://www.pcgamingwiki.com/wiki/Atomic_Heart#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/AtomicHeart/Saved/SaveGames"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/FocusHomeInteractiveSA.579645D26CFD_4hny5m903y3g0/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "675010": {
+  "source": "https://www.pcgamingwiki.com/wiki/MudRunner#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/MudRunner (Epic Games)"
+   },
+   {
+    "hint": "%APPDATA%/SpinTires MudRunner"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/FocusHomeInteractiveSA.29415A83FE0AA_4hny5m903y3g0/LocalCache/Roaming/MudRunnerWinStore (Microsoft Store)"
+   }
+  ]
+ },
+ "678960": {
+  "source": "https://www.pcgamingwiki.com/wiki/Code_Vein#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/CodeVein/Saved/SaveGames"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/NAMCOBANDAIGamesInc.CODEVEINPCBaseGame_gdy2aq6ez762w/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "699130": {
+  "source": "https://www.pcgamingwiki.com/wiki/World_War_Z#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Saber/WWZ/client/storage"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/MadDogGamesLLC.WWZBaseGamePC_6wkgvezv94m76/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/699130/remote"
+   }
+  ]
+ },
+ "701160": {
+  "source": "https://www.pcgamingwiki.com/wiki/Kingdom%3A_Two_Crowns#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/noio/KingdomTwoCrowns/Release/global-v35"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/RawFury.0a615e32-96fb-4bd7-a194-f1dc1fdb4f1f_9s0pnehqffj7t/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "703080": {
+  "source": "https://www.pcgamingwiki.com/wiki/Planet_Zoo#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Frontier Developments/Planet Zoo/<ID do perfil>/Saves"
+   }
+  ]
+ },
+ "731490": {
+  "source": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot_N._Sane_Trilogy#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Crash Bandicoot(TM) N. Sane Trilogy"
+   }
+  ]
+ },
+ "739630": {
+  "source": "https://www.pcgamingwiki.com/wiki/Phasmophobia#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Kinetic Games/Phasmophobia/*.txt"
+   }
+  ]
+ },
+ "753640": {
+  "source": "https://www.pcgamingwiki.com/wiki/Outer_Wilds#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Mobius Digital/Outer Wilds/Saves"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Mobius Digital/Outer Wilds/SteamSaves (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/AnnapurnaInteractive.OuterWilds_c96c51jf6wkvm/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "782330": {
+  "source": "https://www.pcgamingwiki.com/wiki/Doom_Eternal#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/id Software/DOOMEternal/base"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/BethesdaSoftworks.DOOMEternal-PC_3275kfvn8vcwc/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/782330/remote"
+   }
+  ]
+ },
+ "784080": {
+  "source": "https://www.pcgamingwiki.com/wiki/MechWarrior_5%3A_Mercenaries#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/MW5Mercs/Saved/CustomSkins.json"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/MW5Mercs/Saved/SavedLoadouts"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/MW5Mercs/Saved/SaveGames"
+   }
+  ]
+ },
+ "784150": {
+  "source": "https://www.pcgamingwiki.com/wiki/Workers_%26_Resources%3A_Soviet_Republic#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/media_soviet/save"
+   }
+  ]
+ },
+ "805550": {
+  "source": "https://www.pcgamingwiki.com/wiki/Assetto_Corsa_Competizione#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Assetto Corsa Competizione/Savegames"
+   }
+  ]
+ },
+ "813780": {
+  "source": "https://www.pcgamingwiki.com/wiki/Age_of_Empires_II%3A_Definitive_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Games/Age of Empires 2 DE/<ID do perfil>/savegame"
+   },
+   {
+    "hint": "%USERPROFILE%/Games/Age of Empires 2 DE/<ID do perfil>/modes/Pompeii/savegame (Microsoft Store)"
+   }
+  ]
+ },
+ "815370": {
+  "source": "https://www.pcgamingwiki.com/wiki/Green_Hell#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/815370/remote"
+   }
+  ]
+ },
+ "818320": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_The_Incredibles#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Warner Bros. Interactive Entertainment/LEGO The Incredibles/SAVEDGAMES"
+   }
+  ]
+ },
+ "824270": {
+  "source": "https://kovaaks.com/kovaaks/faq",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/FPSAimTrainer/Saved/SaveGames"
+   },
+   {
+    "hint": "Pasta do jogo/FPSAimTrainer/Saved/Stats"
+   }
+  ]
+ },
+ "829110": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_DC_Super-Villains#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Warner Bros. Interactive Entertainment/LEGO DC Super-villains/SAVEDGAMES"
+   }
+  ]
+ },
+ "851850": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dragon_Ball_Z%3A_Kakarot#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/851850/remote"
+   }
+  ]
+ },
+ "880940": {
+  "source": "https://www.pcgamingwiki.com/wiki/Pummel_Party#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Rebuilt Games/Pummel Party"
+   }
+  ]
+ },
+ "916440": {
+  "source": "https://www.pcgamingwiki.com/wiki/Anno_1800#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Anno 1800/accounts"
+   }
+  ]
+ },
+ "920210": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Star_Wars%3A_The_Skywalker_Saga#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Warner Bros. Interactive Entertainment/LEGO Star Wars - The Skywalker Saga/SAVEDGAMES"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/WarnerBros.Interactive.LEGOStarWarsTheSkywalkerSag_ktmk1xygcecda/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "924970": {
+  "source": "https://www.pcgamingwiki.com/wiki/Back_4_Blood#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Back4Blood/Epic/Saved/SaveGames (Epic Games)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Back4Blood/Steam/Saved/SaveGames"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/WarnerBros.Interactive.e172091a-6630-4ff3-959f-830_ktmk1xygcecda/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/924970"
+   }
+  ]
+ },
+ "936790": {
+  "source": "https://www.pcgamingwiki.com/wiki/Life_Is_Strange%3A_True_Colors#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/LifeIsStrange3/Steam/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/39C668CD.ProjectSiren_r7bfsmp40f67j/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "949230": {
+  "source": "https://www.pcgamingwiki.com/wiki/Cities%3A_Skylines_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Colossal Order/Cities Skylines II/Saves (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/949230/remote"
+   }
+  ]
+ },
+ "960090": {
+  "source": "https://www.pcgamingwiki.com/wiki/Bloons_TD_6#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/960090"
+   }
+  ]
+ },
+ "960910": {
+  "source": "https://www.pcgamingwiki.com/wiki/Heavy_Rain#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/HeavyRain (GOG, Steam)"
+   },
+   {
+    "hint": "%USERPROFILE%/Saved Games/HeavyRainJP (Steam)"
+   },
+   {
+    "hint": "%USERPROFILE%/Saved Games/HeavyRainNS (Epic Games)"
+   }
+  ]
+ },
+ "960990": {
+  "source": "https://www.pcgamingwiki.com/wiki/Beyond%3A_Two_Souls#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Beyond Two Souls Steam/Save (Steam)"
+   },
+   {
+    "hint": "Documentos/Quantic Dream/Beyond Two Souls/Save (Epic Games, GOG)"
+   }
+  ]
+ },
+ "962130": {
+  "source": "https://www.pcgamingwiki.com/wiki/Grounded#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Grounded (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.Maine_8wekyb3d8bbwe/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "976310": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mortal_Kombat_11#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/976310/remote"
+   }
+  ]
+ },
+ "976730": {
+  "source": "https://www.pcgamingwiki.com/wiki/Halo%3A_The_Master_Chief_Collection#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.Chelan_8wekyb3d8bbwe/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/976730/remote/<ID do perfil>/Saves"
+   }
+  ]
+ },
+ "990080": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hogwarts_Legacy#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Hogwarts Legacy/Saved/SaveGames/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Hogwarts/Saved/SaveGames/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/HogwartsLegacy/Saved/SaveGames/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Phoenix/Saved/SaveGames/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/WarnerBros.Interactive.PHX_ktmk1xygcecda/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "997010": {
+  "source": "https://www.pcgamingwiki.com/wiki/Police_Simulator_Patrol_Officers#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Boston/Saved/Save Games"
+   }
+  ]
+ },
+ "1030300": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hollow_Knight%3A_Silksong#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Team Cherry/Hollow Knight Silksong"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/TeamCherry.HollowKnightSilksong_y4jvztpgccj42/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1030830": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mafia_II%3A_Definitive_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Mafia II Definitive Edition/Saves/<ID do perfil>"
+   }
+  ]
+ },
+ "1030840": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mafia%3A_Definitive_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Mafia Definitive Edition/Data/<ID do perfil>/gamesaves"
+   },
+   {
+    "hint": "Pasta do jogo/user/Data/Saves/gamesaves (GOG)"
+   }
+  ]
+ },
+ "1057090": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ori_and_the_Will_of_the_Wisps#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Ori and the Will of The Wisps/*.bindata"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Ori and the Will of The Wisps/*.uberstate"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.Patagonia_8wekyb3d8bbwe/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "1066890": {
+  "source": "https://www.pcgamingwiki.com/wiki/Automobilista_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Automobilista 2/savegame/<ID do perfil>/automobilista 2/profiles"
+   }
+  ]
+ },
+ "1086940": {
+  "source": "https://www.pcgamingwiki.com/wiki/Baldur%27s_Gate_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Larian Studios/Baldur's Gate 3/PlayerProfiles/Public/Savegames/Story"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1086940/remote"
+   }
+  ]
+ },
+ "1088850": {
+  "source": "https://www.pcgamingwiki.com/wiki/Marvel%27s_Guardians_of_the_Galaxy#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Epic/Eidos Montreal/Marvel's Guardians of the Galaxy (Epic Games)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/39C668CD.DXM-EidosMontreal_r7bfsmp40f67j/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1088850/remote/gotgsavegame*.dat"
+   }
+  ]
+ },
+ "1097840": {
+  "source": "https://www.pcgamingwiki.com/wiki/Gears_5#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.HalifaxBaseGame_8wekyb3d8bbwe/SystemAppData (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1097840/remote"
+   }
+  ]
+ },
+ "1113000": {
+  "source": "https://www.pcgamingwiki.com/wiki/Persona_4_Golden#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Packages/SEGAofAmericaInc.D0cb6b3aet_s751p9cej88mt/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1113000/remote"
+   }
+  ]
+ },
+ "1118520": {
+  "source": "https://www.pcgamingwiki.com/wiki/Paralives#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Paralives/Paralives/MySavedGames.mod"
+   }
+  ]
+ },
+ "1119730": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ranch_Simulator#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Ranch_Simulator/Saved/SaveGames"
+   }
+  ]
+ },
+ "1135690": {
+  "source": "https://www.pcgamingwiki.com/wiki/Unpacking#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Witch Beam/Unpacking/*.sav"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/HumbleBundle.Unpacking_q2mcdwmzx4qja/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1135690/remote"
+   }
+  ]
+ },
+ "1142710": {
+  "source": "https://www.pcgamingwiki.com/wiki/Total_War%3A_Warhammer_III#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer3/EOS/save_games (Epic Games)"
+   },
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer3/EOS/save_games_multiplayer (Epic Games)"
+   },
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer3/save_games (Steam)"
+   },
+   {
+    "hint": "%APPDATA%/The Creative Assembly/Warhammer3/save_games_multiplayer (Steam)"
+   }
+  ]
+ },
+ "1144200": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ready_or_Not#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/ReadyOrNot/Saved/SaveGames"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/VOIDInteractive.ReadyorNot_wzdj6a56z6mzp/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1151340": {
+  "source": "https://help.bethesda.net/app/answers/detail/a_id/57353/",
+  "note": "Os personagens e o progresso acompanham a conta Bethesda.net no PC."
+ },
+ "1151640": {
+  "source": "https://www.pcgamingwiki.com/wiki/Horizon_Zero_Dawn#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Horizon Zero Dawn/Saved Game"
+   }
+  ]
+ },
+ "1158310": {
+  "source": "https://www.pcgamingwiki.com/wiki/Crusader_Kings_III#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Paradox Interactive/Crusader Kings III/save games"
+   }
+  ]
+ },
+ "1172620": {
+  "source": "https://support.seaofthieves.com/articles/17618801544978-Will-my-progress-carry-between-PC-Xbox-and-PlayStation-platforms",
+  "note": "O progresso do pirata acompanha a conta Xbox."
+ },
+ "1174180": {
+  "source": "https://www.pcgamingwiki.com/wiki/Red_Dead_Redemption_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Rockstar Games/Red Dead Redemption 2/Profiles/<ID do perfil>"
+   }
+  ]
+ },
+ "1177980": {
+  "source": "https://www.pcgamingwiki.com/wiki/Little_Kitty%2C_Big_City#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Double Dagger Studio/Little Kitty, Big City"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/DoubleDaggerStudio.33389DEE9C2FF_gnfvbrdh3f00m/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1182900": {
+  "source": "https://www.pcgamingwiki.com/wiki/A_Plague_Tale%3A_Requiem#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/GOG.com/Galaxy/Applications/55243620139303375/Storage/Shared/Files (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/FocusHomeInteractiveSA.APlagueTaleRequiem-Windows_4hny5m903y3g0/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1182900/remote"
+   }
+  ]
+ },
+ "1203620": {
+  "source": "https://www.pcgamingwiki.com/wiki/Enshrouded#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1203620/remote/*.ksd"
+   }
+  ]
+ },
+ "1222140": {
+  "source": "https://www.pcgamingwiki.com/wiki/Detroit%3A_Become_Human#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Quantic Dream/Detroit Become Human"
+   }
+  ]
+ },
+ "1222680": {
+  "source": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Need for Speed Heat/SaveGame/savegame"
+   }
+  ]
+ },
+ "1222690": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dragon_Age%3A_Inquisition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/BioWare/Dragon Age Inquisition/Save"
+   }
+  ]
+ },
+ "1222700": {
+  "source": "https://www.pcgamingwiki.com/wiki/A_Way_Out#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/A Way Out/Saves"
+   }
+  ]
+ },
+ "1225570": {
+  "source": "https://www.pcgamingwiki.com/wiki/Unravel_Two#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/UnravelTwo"
+   }
+  ]
+ },
+ "1229490": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ultrakill#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/steamapps/common/ULTRAKILL/Saves"
+   }
+  ]
+ },
+ "1235140": {
+  "source": "https://www.pcgamingwiki.com/wiki/Yakuza%3A_Like_a_Dragon#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Sega/YakuzaLikeADragon/<ID do perfil>"
+   },
+   {
+    "hint": "%APPDATA%/Sega/YakuzaLikeADragon_GOG/<ID do perfil> (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/SEGAofAmericaInc.Yazawa_s751p9cej88mt/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "1237320": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sonic_Frontiers#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/SonicFrontiers/steam/<ID do perfil> (Steam)"
+   }
+  ]
+ },
+ "1237950": {
+  "source": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_%282017%29#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/STAR WARS Battlefront II/settings"
+   }
+  ]
+ },
+ "1237970": {
+  "source": "https://www.pcgamingwiki.com/wiki/Titanfall_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Respawn/Titanfall2/profile/savegames"
+   }
+  ]
+ },
+ "1238810": {
+  "source": "https://www.pcgamingwiki.com/wiki/Battlefield_V#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Battlefield V/settings"
+   }
+  ]
+ },
+ "1238820": {
+  "source": "https://www.pcgamingwiki.com/wiki/Battlefield_3#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Battlefield 3/settings"
+   }
+  ]
+ },
+ "1238840": {
+  "source": "https://www.pcgamingwiki.com/wiki/Battlefield_1#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Battlefield 1/settings"
+   }
+  ]
+ },
+ "1238860": {
+  "source": "https://www.pcgamingwiki.com/wiki/Battlefield_4#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Battlefield 4/settings"
+   }
+  ]
+ },
+ "1244460": {
+  "source": "https://www.pcgamingwiki.com/wiki/Jurassic_World_Evolution_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Frontier Developments/Jurassic World Evolution 2"
+   }
+  ]
+ },
+ "1245620": {
+  "source": "https://www.pcgamingwiki.com/wiki/Elden_Ring#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/EldenRing/<ID do perfil>"
+   }
+  ]
+ },
+ "1248130": {
+  "source": "https://www.pcgamingwiki.com/wiki/Farming_Simulator_22#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FarmingSimulator2022/savegame*"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/GIANTSSoftware.FarmingSimulator22-Window10Edition_fa8jxm5fj0esw/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1250410": {
+  "source": "https://www.pcgamingwiki.com/wiki/Microsoft_Flight_Simulator_%282020%29#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1250410/remote"
+   }
+  ]
+ },
+ "1259420": {
+  "source": "https://www.pcgamingwiki.com/wiki/Days_Gone#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/BendGame/Saved/<ID do perfil>"
+   }
+  ]
+ },
+ "1262540": {
+  "source": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_%282016%29#Save_game_data_location",
+  "note": "O caminho de um save local do Windows ainda precisa de confirmação."
+ },
+ "1262560": {
+  "source": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Most_Wanted_%282012%29#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Criterion Games/Need For Speed(TM) Most Wanted/Save"
+   }
+  ]
+ },
+ "1262580": {
+  "source": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Payback#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Need For Speed(TM) Payback"
+   }
+  ]
+ },
+ "1265920": {
+  "source": "https://www.pcgamingwiki.com/wiki/Life_Is_Strange_Remastered#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/LiS/Saved/SaveGames"
+   }
+  ]
+ },
+ "1273400": {
+  "source": "https://www.pcgamingwiki.com/wiki/Construction_Simulator#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLowweltenbauer-se/ConSim/Profiles"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLowweltenbauer-se/ConSim/UserData"
+   }
+  ]
+ },
+ "1295660": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sid_Meier%27s_Civilization_VII#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Sid Meier's Civilization VII/Saves"
+   }
+  ]
+ },
+ "1326470": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sons_of_the_Forest#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Endnight/SonsOfTheForest/Saves"
+   }
+  ]
+ },
+ "1328670": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mass_Effect_Legendary_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/BioWare/Mass Effect Legendary Edition/Save"
+   }
+  ]
+ },
+ "1331550": {
+  "source": "https://www.pcgamingwiki.com/wiki/Big_Ambitions#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Hovgaard Games/Big Ambitions/SaveGames"
+   }
+  ]
+ },
+ "1332010": {
+  "source": "https://www.pcgamingwiki.com/wiki/Stray#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Hk_project/Saved/SaveGames/<ID do perfil>/Slots/Slot_*/Data.sav"
+   }
+  ]
+ },
+ "1358700": {
+  "source": "https://www.pcgamingwiki.com/wiki/Stranger_of_Paradise%3A_Final_Fantasy_Origin#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/STRANGER OF PARADISE FINAL FANTASY ORIGIN/EOS/<ID do perfil> (Epic Games)"
+   },
+   {
+    "hint": "Documentos/My Games/STRANGER OF PARADISE FINAL FANTASY ORIGIN/Steam/<ID do perfil> (Steam)"
+   }
+  ]
+ },
+ "1363080": {
+  "source": "https://www.pcgamingwiki.com/wiki/Manor_Lords#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/ManorLords/Saved/SaveGames/*.sav"
+   }
+  ]
+ },
+ "1364780": {
+  "source": "https://www.pcgamingwiki.com/wiki/Street_Fighter_6#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1364780/remote/win64_save"
+   }
+  ]
+ },
+ "1378990": {
+  "source": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot_4%3A_It%27s_About_Time#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/CrashBandicoot4/Saved/SaveGames"
+   }
+  ]
+ },
+ "1384160": {
+  "source": "https://www.pcgamingwiki.com/wiki/Guilty_Gear_Strive#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/GGST/Saved/SaveGames/<ID do perfil>"
+   }
+  ]
+ },
+ "1401590": {
+  "source": "https://www.pcgamingwiki.com/wiki/Disney_Dreamlight_Valley#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Gameloft/Disney Dreamlight Valley"
+   }
+  ]
+ },
+ "1462040": {
+  "source": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_VII_Remake_Intergrade#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY VII REMAKE/EOS (Epic Games)"
+   },
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY VII REMAKE/Steam (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/39EA002F.EXED1_n746a19ndrrjg/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1466860": {
+  "source": "https://www.pcgamingwiki.com/wiki/Age_of_Empires_IV#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Age of Empires IV/Users/<ID do perfil>/Savegames"
+   }
+  ]
+ },
+ "1488200": {
+  "source": "https://www.pcgamingwiki.com/wiki/Symphony_of_War%3A_The_Nephilim_Saga#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Nephilim/*Save*.rvdata2"
+   },
+   {
+    "hint": "Pasta do jogo/savedata/*.rvdata2"
+   }
+  ]
+ },
+ "1494810": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mortal_Sin#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Doronik Games/Mortal Sin/*.sav"
+   }
+  ]
+ },
+ "1496790": {
+  "source": "https://www.pcgamingwiki.com/wiki/Gotham_Knights#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/WB Games/Gotham Knights/Steam/Saved/SaveGames/<ID do perfil> (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/WarnerBros.Interactive.ea2bab08-46b7-40e4-bdd5-590_ktmk1xygcecda/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "1498570": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_King_of_Fighters_XV#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/KOFXV/Saved/SaveGames"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/SNKCORPORATION.THEKINGOFFIGHTERSXVWin10_m9wgjevqarnpp/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1517290": {
+  "source": "https://help.ea.com/en/articles/battlefield/battlefield-2042/cross-play/",
+  "note": "O progresso e os itens acompanham a conta EA vinculada."
+ },
+ "1547000": {
+  "source": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto%3A_San_Andreas_%E2%80%93_The_Definitive_Edition#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Rockstar Games/GTA San Andreas Definitive Edition/Profiles/<ID do perfil>"
+   }
+  ]
+ },
+ "1551360": {
+  "source": "https://www.pcgamingwiki.com/wiki/Forza_Horizon_5#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.624F8B84B80_8wekyb3d8bbwe/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1551360/remote/<ID do perfil>"
+   }
+  ]
+ },
+ "1551980": {
+  "source": "https://www.pcgamingwiki.com/wiki/Clive_Barker%27s_Hellraiser%3A_Revival#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Hellraiser/Saved/SaveGames"
+   }
+  ]
+ },
+ "1562430": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dredge#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Black Salt Games/DREDGE/eos/saves (Epic Games)"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Black Salt Games/DREDGE/gog_galaxy/saves (GOG)"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Black Salt Games/DREDGE/saves"
+   }
+  ]
+ },
+ "1569580": {
+  "source": "https://www.pcgamingwiki.com/wiki/Blue_Prince#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Dogubomb/BLUE PRINCE/storage"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/RawFury.BluePrince_9s0pnehqffj7t/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1577120": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Quarry#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/TheQuarry/Saved/SaveGames"
+   }
+  ]
+ },
+ "1593500": {
+  "source": "https://www.pcgamingwiki.com/wiki/God_of_War#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/God of War"
+   }
+  ]
+ },
+ "1599660": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sackboy%3A_A_Big_Adventure#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Sackboy/Steam/SaveGames (Steam)"
+   }
+  ]
+ },
+ "1608070": {
+  "source": "https://www.pcgamingwiki.com/wiki/Crisis_Core%3A_Final_Fantasy_VII_Reunion#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/CRISIS CORE FINAL FANTASY VII REUNION/Steam/<ID do perfil>"
+   }
+  ]
+ },
+ "1623730": {
+  "source": "https://www.pcgamingwiki.com/wiki/Palworld#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Pal/Saved/SaveGames/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/PocketpairInc.Palworld_ad4psfrxyesvt/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "1627720": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lies_of_P#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/LiesofP/Saved/SaveGames/<ID do perfil> (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Neowiz.3616725F496B_r4z3116tdh636/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "1637320": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dome_Keeper#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Godot/app_userdata/Dome Keeper"
+   }
+  ]
+ },
+ "1643320": {
+  "source": "https://www.pcgamingwiki.com/wiki/S.T.A.L.K.E.R._2%3A_Heart_of_Chornobyl#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/GOG/*.bak (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/GOG/*.sav (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/GOG/SaveGames (GOG)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/SaveGames"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/STEAM/*.bak (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/STEAM/*.sav (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Stalker2/Saved/STEAM/SaveGames (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/GSCGameWorld.S.T.A.L.K.E.R.2HeartofChernobyl_6fr1t1rwfarwt/SystemAppData/xgs/<ID do perfil>/SaveGames (Microsoft Store)"
+   }
+  ]
+ },
+ "1650010": {
+  "source": "https://steamdb.info/app/1650010/ufs/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Ride5/Saved/SaveGames"
+   }
+  ]
+ },
+ "1659040": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hitman%3A_World_of_Assassination#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/IO Interactive/Epic/<ID do perfil>/HITMAN3 (Epic Games)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/IOInteractiveAS.PC-HITMAN3-BaseGame_6h0y724g59e1w/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1659040/remote"
+   }
+  ]
+ },
+ "1659420": {
+  "source": "https://www.pcgamingwiki.com/wiki/Uncharted%3A_Legacy_of_Thieves_Collection#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Uncharted Legacy of Thieves Collection/users/<ID do perfil>"
+   }
+  ]
+ },
+ "1669000": {
+  "source": "https://www.pcgamingwiki.com/wiki/Age_of_Wonders_4#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Paradox Interactive/Age of Wonders 4/Storage"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1669000/remote"
+   }
+  ]
+ },
+ "1671210": {
+  "source": "https://www.pcgamingwiki.com/wiki/Deltarune#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/DELTARUNE"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1671210"
+   }
+  ]
+ },
+ "1687950": {
+  "source": "https://www.pcgamingwiki.com/wiki/Persona_5_Royal#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/P5R/Steam/<ID do perfil>/savedata (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/SEGAofAmericaInc.F0cb6b3aer_s751p9cej88mt/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "1693980": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dead_Space_%282023%29#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Dead Space (2023)/settings"
+   },
+   {
+    "hint": "Documentos/Dead Space (2023)/settings/steam (Steam)"
+   }
+  ]
+ },
+ "1716740": {
+  "source": "https://www.pcgamingwiki.com/wiki/Starfield#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Starfield/Saves"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/BethesdaSoftworks.ProjectGold_3275kfvn8vcwc/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1716740/remote"
+   }
+  ]
+ },
+ "1740720": {
+  "source": "https://www.pcgamingwiki.com/wiki/Have_a_Nice_Death#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/MagicDesignStudio/HaveANiceDeath"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/PerfectWorldEntertainment.HaveaNiceDeath_jrajkyc4tsa6w/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1761390": {
+  "source": "https://www.pcgamingwiki.com/wiki/Hatsune_Miku%3A_Project_DIVA_Mega_Mix%2B#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/Project DIVA MEGA39's/Steam/<ID do perfil>/*.dat"
+   }
+  ]
+ },
+ "1771300": {
+  "source": "https://www.pcgamingwiki.com/wiki/Kingdom_Come%3A_Deliverance_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/kingdomcome2/saves"
+   }
+  ]
+ },
+ "1774580": {
+  "source": "https://www.pcgamingwiki.com/wiki/Star_Wars_Jedi%3A_Survivor#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Respawn/JediSurvivor"
+   }
+  ]
+ },
+ "1778820": {
+  "source": "https://www.pcgamingwiki.com/wiki/Tekken_8#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/TEKKEN 8/Saved/SaveGames"
+   }
+  ]
+ },
+ "1790600": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dragon_Ball%3A_Sparking%21_Zero#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/SaveGame/<ID do perfil>/MainGameSaveData"
+   },
+   {
+    "hint": "Pasta do jogo/SaveGame/<ID do perfil>/SystemSaveData"
+   }
+  ]
+ },
+ "1796220": {
+  "source": "https://steamcommunity.com/app/1796220/discussions/0/3883850599443896101/",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Brainwash Gang/Laika_ Aged through Blood/saves"
+   }
+  ]
+ },
+ "1796470": {
+  "source": "https://www.pcgamingwiki.com/wiki/Haste#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/SteamData/save.haste"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1796470/remote/save.haste"
+   }
+  ]
+ },
+ "1817070": {
+  "source": "https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Marvel's Spider-Man Remastered/<ID do perfil>/slot*.save"
+   }
+  ]
+ },
+ "1817190": {
+  "source": "https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man%3A_Miles_Morales#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Marvel's Spider-Man Miles Morales/<ID do perfil>"
+   }
+  ]
+ },
+ "1845910": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dragon_Age%3A_The_Veilguard#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/BioWare/Dragon Age The Veilguard Character Creator/save games"
+   },
+   {
+    "hint": "Documentos/BioWare/Dragon Age The Veilguard/save games"
+   }
+  ]
+ },
+ "1846380": {
+  "source": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Unbound#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Need For Speed(TM) Unbound/SaveGame"
+   }
+  ]
+ },
+ "1850570": {
+  "source": "https://www.pcgamingwiki.com/wiki/Death_Stranding_Director%27s_Cut#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/KojimaProductions/DeathStrandingDC/<ID do perfil>"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/KojimaProductions/DeathStrandingDC/<ID do perfil> (Epic Games)"
+   }
+  ]
+ },
+ "1874000": {
+  "source": "https://www.pcgamingwiki.com/wiki/Life_Is_Strange%3A_Double_Exposure#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/LifeIsStrangeDoubleExposure/Steam/Saved/*.sav (Steam)"
+   }
+  ]
+ },
+ "1888930": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Last_of_Us_Part_I#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/The Last of Us Part I/users/<ID do perfil>/savedata"
+   }
+  ]
+ },
+ "1895880": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ratchet_%26_Clank%3A_Rift_Apart#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Ratchet & Clank - Rift Apart/<ID do perfil>"
+   }
+  ]
+ },
+ "1903340": {
+  "source": "https://www.pcgamingwiki.com/wiki/Clair_Obscur%3A_Expedition_33#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Sandfall/Saved/SaveGames/<ID do perfil>/*.sav (Epic Games, Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/KeplerInteractive.Expedition33_ymj30pw7xe604/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "1924170": {
+  "source": "https://steamdb.info/app/1924170/ufs/",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/TT Isle of Man Ride on the Edge 3/SAVEDATA"
+   }
+  ]
+ },
+ "1934680": {
+  "source": "https://www.pcgamingwiki.com/wiki/Age_of_Mythology%3A_Retold#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Games/Age of Mythology Retold/<ID do perfil>/savegames"
+   }
+  ]
+ },
+ "1940340": {
+  "source": "https://www.pcgamingwiki.com/wiki/Darkest_Dungeon_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/RedHook/Darkest Dungeon II/SaveFiles/<ID do perfil>"
+   }
+  ]
+ },
+ "1941540": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mafia%3A_The_Old_Country#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Hangar 13 Games/Mafia The Old Country/SaveGames/<ID do perfil>/*.sav"
+   }
+  ]
+ },
+ "1971870": {
+  "source": "https://steamdb.info/app/1971870/ufs/",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/1971870/remote/save"
+   }
+  ]
+ },
+ "1985810": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_Cold_War#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Call Of Duty Black Ops Cold War/player/<ID do perfil>"
+   }
+  ]
+ },
+ "1985820": {
+  "source": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Vanguard#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Call of Duty Vanguard/player"
+   }
+  ]
+ },
+ "2005010": {
+  "source": "https://www.pcgamingwiki.com/wiki/Warhammer_40%2C000%3A_Boltgun#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Boltgun/Saved/SaveGames/<ID do perfil>"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/FocusHomeInteractiveSA.Boltgun-Windows_4hny5m903y3g0/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "2050650": {
+  "source": "https://www.pcgamingwiki.com/wiki/Resident_Evil_4_%282023%29#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/2050650/remote/win64_save"
+   }
+  ]
+ },
+ "2054970": {
+  "source": "https://www.pcgamingwiki.com/wiki/Dragon%27s_Dogma_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/2054970/remote"
+   }
+  ]
+ },
+ "2057760": {
+  "source": "https://www.pcgamingwiki.com/wiki/Esoteric_Ebb#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Christoffer Bodegard/Esoteric Ebb/SaveFiles"
+   }
+  ]
+ },
+ "2058750": {
+  "source": "https://steamdb.info/app/2058750/ufs/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Supercross6/Saved/SaveGames"
+   }
+  ]
+ },
+ "2071280": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ravenswatch#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/_Save"
+   }
+  ]
+ },
+ "2072450": {
+  "source": "https://www.pcgamingwiki.com/wiki/Like_a_Dragon%3A_Infinite_Wealth#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Sega/LikeADragon8/Steam/<ID do perfil> (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/SEGAofAmericaInc.ProjectElvis_s751p9cej88mt/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "2076010": {
+  "source": "https://www.pcgamingwiki.com/wiki/Under_Night_In-Birth_II_Sys%3ACeles#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/Save/&*123;<ID do perfil>&*125;"
+   }
+  ]
+ },
+ "2138710": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sifu#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Sifu/Saved/SaveGames/<ID do perfil>/Sifu*.sav (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Sifu/Saved/SaveGames/development/<ID do perfil>/Sifu*.sav (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Sifu/Saved/SaveGames/Sifu*.sav"
+   }
+  ]
+ },
+ "2161700": {
+  "source": "https://www.pcgamingwiki.com/wiki/Persona_3_Reload#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/P3R/Steam/<ID do perfil> (Steam)"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/SEGAofAmericaInc.L0cb6b3aea_s751p9cej88mt/SystemAppData/wgs/<ID do perfil> (Microsoft Store)"
+   }
+  ]
+ },
+ "2172010": {
+  "source": "https://www.pcgamingwiki.com/wiki/Until_Dawn#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/Bates/Saved/SaveGames/<ID do perfil>"
+   }
+  ]
+ },
+ "2183900": {
+  "source": "https://www.pcgamingwiki.com/wiki/Warhammer_40%2C000%3A_Space_Marine_II#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Saber/Space Marine 2/storage/steam/user/<ID do perfil>/Main/config (Steam)"
+   }
+  ]
+ },
+ "2185060": {
+  "source": "https://www.pcgamingwiki.com/wiki/Two_Point_Museum#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Two Point Studios/Two Point Museum/Cloud<ID do perfil>"
+   }
+  ]
+ },
+ "2215430": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ghost_of_Tsushima_Director%27s_Cut#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Ghost of Tsushima DIRECTOR'S CUT/<ID do perfil>"
+   }
+  ]
+ },
+ "2231380": {
+  "source": "https://www.pcgamingwiki.com/wiki/Tom_Clancy%27s_Ghost_Recon_Breakpoint#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/11903"
+   }
+  ]
+ },
+ "2239550": {
+  "source": "https://www.pcgamingwiki.com/wiki/Watch_Dogs%3A_Legion#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/3353"
+   }
+  ]
+ },
+ "2246340": {
+  "source": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Wilds#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/2246340/remote/win64_save"
+   }
+  ]
+ },
+ "2290180": {
+  "source": "https://www.ubisoft.com/en-gb/help/article/000097917",
+  "note": "O progresso acompanha a conta Ubisoft."
+ },
+ "2300320": {
+  "source": "https://www.pcgamingwiki.com/wiki/Farming_Simulator_25#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FarmingSimulator2025/savegame*"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/GIANTSSoftware.FarmingSimulator25PC_fa8jxm5fj0esw/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "2313700": {
+  "source": "https://www.pcgamingwiki.com/wiki/Constance#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/bluebackpack/CONSTANCE/Saves/Prod"
+   }
+  ]
+ },
+ "2321470": {
+  "source": "https://www.pcgamingwiki.com/wiki/Deep_Rock_Galactic%3A_Survivor#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Funday Games/DRG Survivor"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Funday Games/DRG Survivor/steam/*/*.dat (Steam)"
+   }
+  ]
+ },
+ "2322010": {
+  "source": "https://www.pcgamingwiki.com/wiki/God_of_War_Ragnar%C3%B6k#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/God of War Ragnarök/<ID do perfil>"
+   }
+  ]
+ },
+ "2327720": {
+  "source": "https://steamdb.info/app/2327720/ufs/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Forward Development/CityCarDriving2/Saved/SaveGames"
+   }
+  ]
+ },
+ "2344520": {
+  "source": "https://us.forums.blizzard.com/en/d4/t/lost-progress-cosmetics-licenses-after-link-change/33405",
+  "note": "Os personagens e o progresso ficam na conta Battle.net."
+ },
+ "2358720": {
+  "source": "https://www.pcgamingwiki.com/wiki/Black_Myth%3A_Wukong#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/b1/Saved/SaveGames/<ID do perfil>/*.sav"
+   },
+   {
+    "hint": "Pasta do jogo/b1/Saved/SaveGamesBackup"
+   }
+  ]
+ },
+ "2369390": {
+  "source": "https://www.pcgamingwiki.com/wiki/Far_Cry_6#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/5266"
+   }
+  ]
+ },
+ "2373990": {
+  "source": "https://www.pcgamingwiki.com/wiki/Solo_Leveling%3A_Arise#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/NetmarbleNeo/Solo_Leveling_ARISE_OVERDRIVE/<ID do perfil>/SaveFolder"
+   }
+  ]
+ },
+ "2399420": {
+  "source": "https://www.overtake.gg/news/local-and-transferable-le-mans-ultimate-saves-custom-co-op-potential.2461/",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/UserData/Saves/Race Weekend"
+   }
+  ]
+ },
+ "2399830": {
+  "source": "https://www.pcgamingwiki.com/wiki/ARK%3A_Survival_Ascended#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta do jogo/ShooterGame/Saved/SavedArksLocal"
+   }
+  ]
+ },
+ "2416450": {
+  "source": "https://www.pcgamingwiki.com/wiki/Mouse%3A_P.I._For_Hire#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Fumi Games/MOUSE/Save"
+   }
+  ]
+ },
+ "2420110": {
+  "source": "https://www.pcgamingwiki.com/wiki/Horizon_Forbidden_West#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Horizon Forbidden West Complete Edition/<ID do perfil>"
+   }
+  ]
+ },
+ "2440510": {
+  "source": "https://support.forza.net/hc/en-us/articles/21425443020179-Forza-Motorsport-Cross-Play-and-Cross-Progression",
+  "note": "O progresso fica nos servidores de Forza Motorsport."
+ },
+ "2456740": {
+  "source": "https://www.pcgamingwiki.com/wiki/InZOI#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/My Documents/inZOI/SaveGames"
+   }
+  ]
+ },
+ "2457220": {
+  "source": "https://www.pcgamingwiki.com/wiki/Avowed#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/Avowed"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.Avowed_8wekyb3d8bbwe/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "2466900": {
+  "source": "https://steamdb.info/app/2466900/ufs/",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Mother Gaia Studio/The Posthumous Investigation/Saves"
+   }
+  ]
+ },
+ "2486820": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sonic_Racing%3A_CrossWorlds#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/SonicRacingCrossWorlds/Epic/<ID do perfil> (Epic Games)"
+   },
+   {
+    "hint": "%APPDATA%/SEGA/SonicRacingCrossWorlds/steam/<ID do perfil> (Steam)"
+   }
+  ]
+ },
+ "2492040": {
+  "source": "https://www.pcgamingwiki.com/wiki/Fatal_Fury%3A_City_of_the_Wolves#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/CotW/Saved/SaveGames/<ID do perfil>/*.sav"
+   },
+   {
+    "hint": "Pasta do jogo/CotW/Saved/SaveGames/<ID do perfil>/*.sav"
+   }
+  ]
+ },
+ "2513280": {
+  "source": "https://www.pcgamingwiki.com/wiki/Sonic_X_Shadow_Generations#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/<ID do perfil>/game0/gamedata.sav (Steam)"
+   },
+   {
+    "hint": "%APPDATA%/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/<ID do perfil>/saved/savedata/gene_PC.sav (Steam)"
+   }
+  ]
+ },
+ "2515020": {
+  "source": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_XVI#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY XVI"
+   }
+  ]
+ },
+ "2531310": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Last_of_Us_Part_II_Remastered#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/The Last of Us Part II/<ID do perfil>/savedata"
+   }
+  ]
+ },
+ "2537590": {
+  "source": "https://flightsimulator.zendesk.com/hc/en-us/articles/17123300945052-Career-mode-FAQ",
+  "note": "O progresso da carreira fica no save em nuvem da conta do simulador."
+ },
+ "2561580": {
+  "source": "https://www.pcgamingwiki.com/wiki/Horizon_Zero_Dawn_Remastered#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Horizon Zero Dawn Remastered/<ID do perfil>/*.dat"
+   }
+  ]
+ },
+ "2622380": {
+  "source": "https://www.pcgamingwiki.com/wiki/Elden_Ring_Nightreign#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/Nightreign/<ID do perfil>/NR0000.sl2"
+   }
+  ]
+ },
+ "2627260": {
+  "source": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_4#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/NINJAGAIDEN4"
+   },
+   {
+    "hint": "%LOCALAPPDATA%/Packages/Microsoft.TOROretail_8wekyb3d8bbwe/SystemAppData/wgs (Microsoft Store)"
+   }
+  ]
+ },
+ "2651280": {
+  "source": "https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Marvel's Spider-Man 2/<ID do perfil>"
+   }
+  ]
+ },
+ "2668510": {
+  "source": "https://www.pcgamingwiki.com/wiki/Red_Dead_Redemption#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Rockstar Games/Red Dead Redemption/Profiles/<ID do perfil>"
+   }
+  ]
+ },
+ "2669450": {
+  "source": "https://steamcommunity.com/app/2669450/discussions/2/571554545009837023/",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/SareptaStudio/MyChildNewBeginnings/SaveGames"
+   }
+  ]
+ },
+ "2670630": {
+  "source": "https://www.pcgamingwiki.com/wiki/Supermarket_Simulator#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Nokta Games/Supermarket Simulator"
+   }
+  ]
+ },
+ "2677660": {
+  "source": "https://www.pcgamingwiki.com/wiki/Indiana_Jones_and_the_Great_Circle#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Packages/BethesdaSoftworks.ProjectRelic_3275kfvn8vcwc/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/2677660/remote"
+   }
+  ]
+ },
+ "2680010": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_First_Berserker%3A_Khazan#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/The First Berserker Khazan/Saved/SaveGames/<ID do perfil>"
+   }
+  ]
+ },
+ "2694490": {
+  "source": "https://store.steampowered.com/news/posts/?appids=238960&enddate=1731568982&feed=steam_community_announcements",
+  "note": "O progresso acompanha a conta de Path of Exile entre plataformas."
+ },
+ "2698940": {
+  "source": "https://www.ubisoft.com/en-us/help/the-crew-motorfest/gameplay/article/cross-progression-in-the-crew-motorfest/000105263",
+  "note": "O progresso acompanha a conta Ubisoft."
+ },
+ "2749950": {
+  "source": "https://steamdb.info/app/2749950/ufs/",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/NeuronaGames/EsportsManager/Save"
+   }
+  ]
+ },
+ "2784470": {
+  "source": "https://www.pcgamingwiki.com/wiki/9_Kings#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/SadSocket/9Kings"
+   }
+  ]
+ },
+ "2840770": {
+  "source": "https://www.pcgamingwiki.com/wiki/Avatar%3A_Frontiers_of_Pandora#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/4740"
+   }
+  ]
+ },
+ "2842040": {
+  "source": "https://www.pcgamingwiki.com/wiki/Star_Wars_Outlaws#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta de Ubisoft Connect/savegames/<ID do perfil>/17903"
+   }
+  ]
+ },
+ "2868840": {
+  "source": "https://www.pcgamingwiki.com/wiki/Slay_the_Spire_2#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SlayTheSpire2/steam/<ID do perfil>"
+   }
+  ]
+ },
+ "2878600": {
+  "source": "https://www.pcgamingwiki.com/wiki/Harry_Potter%3A_Quidditch_Champions#Save_game_data_location",
+  "note": "O caminho de um save local do Windows ainda precisa de confirmação."
+ },
+ "2909400": {
+  "source": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_VII_Rebirth#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/My Games/FINAL FANTASY VII REBIRTH/Steam/<ID do perfil> (Steam)"
+   }
+  ]
+ },
+ "2928600": {
+  "source": "https://steamcommunity.com/app/2928600/discussions/0/597408383633618855/",
+  "locations": [
+   {
+    "hint": "%APPDATA%/SEGA/Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles2/Steam/<ID do perfil>"
+   }
+  ]
+ },
+ "2950340": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lego_Harry_Potter_Collection#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%APPDATA%/LegoHarry1-4"
+   },
+   {
+    "hint": "%APPDATA%/LegoHarry5-7"
+   }
+  ]
+ },
+ "3010850": {
+  "source": "https://steamdb.info/app/3010850/ufs/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Microsoft/Gears of War E-Day/Saves/<ID do perfil>"
+   }
+  ]
+ },
+ "3017860": {
+  "source": "https://www.pcgamingwiki.com/wiki/Doom%3A_The_Dark_Ages#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Packages/BethesdaSoftworks.ProjectTitan_3275kfvn8vcwc/SystemAppData/wgs (Microsoft Store)"
+   },
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/3017860/remote"
+   }
+  ]
+ },
+ "3077390": {
+  "source": "https://steamdb.info/app/3077390/ufs/",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/MotoGP25/Saved/SaveGames"
+   }
+  ]
+ },
+ "3105440": {
+  "source": "https://www.pcgamingwiki.com/wiki/Heroes_of_Might_and_Magic%3A_Olden_Era#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Unfrozen/HeroesOldenEra/user/Steam_<ID do perfil>/campaign (Steam)"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Unfrozen/HeroesOldenEra/user/Steam_<ID do perfil>/my_map_templates (Steam)"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Unfrozen/HeroesOldenEra/user/Steam_<ID do perfil>/my_maps (Steam)"
+   },
+   {
+    "hint": "%USERPROFILE%/AppData/LocalLow/Unfrozen/HeroesOldenEra/user/Steam_<ID do perfil>/saves (Steam)"
+   }
+  ]
+ },
+ "3180070": {
+  "source": "https://www.pcgamingwiki.com/wiki/No%2C_I%27m_Not_a_Human#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Pasta da Steam/userdata/<ID do perfil>/3180070/remote/GameSaveData.sav"
+   }
+  ]
+ },
+ "3188660": {
+  "source": "https://store.steampowered.com/app/3188660/",
+  "note": "O caminho de um save local do Windows ainda precisa de confirmação."
+ },
+ "3218350": {
+  "source": "https://news.melvoridle.com/the-melvor-idle-2-demo-is-now-live/",
+  "note": "O desenvolvedor recomenda guardar uma cópia local. O caminho no Windows ainda precisa de confirmação."
+ },
+ "3240220": {
+  "source": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_V_Enhanced#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/Rockstar Games/GTAV Enhanced/Profiles/<ID do perfil>"
+   }
+  ]
+ },
+ "3314070": {
+  "source": "https://www.pcgamingwiki.com/wiki/The_Sims_2_Legacy_Collection#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "Documentos/EA Games/The Sims 2 Legacy"
+   }
+  ]
+ },
+ "3321460": {
+  "source": "https://www.pcgamingwiki.com/wiki/Crimson_Desert#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/Pearl Abyss/CD/save/<ID do perfil>"
+   }
+  ]
+ },
+ "3378960": {
+  "source": "https://www.pcgamingwiki.com/wiki/Lost_Soul_Aside#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%USERPROFILE%/Saved Games/LostSoulAside/<ID do perfil>"
+   }
+  ]
+ },
+ "3489700": {
+  "source": "https://www.pcgamingwiki.com/wiki/Stellar_Blade#Save_game_data_location",
+  "locations": [
+   {
+    "hint": "%LOCALAPPDATA%/SB/Saved/SaveGames"
+   }
+  ]
+ }
+}
