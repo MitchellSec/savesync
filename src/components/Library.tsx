@@ -7,6 +7,11 @@ import { findCatalogId, suggestCovers, useCatalog, type CatalogGame } from '../l
 import { storageErrorMessage } from '../lib/preferences';
 import { BackupBarcode } from './BackupBarcode';
 import { SaveSuggestions } from './SaveSuggestions';
+import { CatalogSearch } from './CatalogSearch';
+import { EmptyLibraryHero } from './EmptyLibraryHero';
+
+/** The grid shows at least this many tiles (games, the add tile, then empty slots). */
+const EMPTY_SLOTS = 12;
 import { CatalogSavePaths, type DetectedFolder } from './CatalogSavePaths';
 import { CoverPicker } from './CoverPicker';
 import { GameArt } from './GameArt';
@@ -159,6 +164,11 @@ export function Library({
     window.requestAnimationFrame(() => document.getElementById('game-name')?.focus());
   }
 
+  function startRegistering() {
+    setFeedback(undefined);
+    setRegistering(true);
+  }
+
   useEffect(() => {
     if (!catalogRequest || library.state !== 'ready') return;
     chooseFromCatalog(catalogRequest);
@@ -232,23 +242,19 @@ export function Library({
 
   return (
     <>
-      {library.games.length > 0 && (
-        <div className="library-toolbar">
-          <p>
-            {library.games.length} {library.games.length === 1 ? 'jogo' : 'jogos'}
-          </p>
-          <button
-            className="secondary-button"
-            type="button"
-            onClick={() => {
-              setFeedback(undefined);
-              setRegistering(true);
-            }}
-          >
-            <Plus size={17} aria-hidden="true" /> Cadastrar jogo
-          </button>
-        </div>
-      )}
+      <div className="library-toolbar">
+        <CatalogSearch onChoose={chooseFromCatalog} disabled={busy} />
+        {library.games.length > 0 && (
+          <div className="library-toolbar-end">
+            <p>
+              {library.games.length} {library.games.length === 1 ? 'jogo' : 'jogos'}
+            </p>
+            <button className="secondary-button" type="button" onClick={startRegistering}>
+              <Plus size={17} aria-hidden="true" /> Cadastrar jogo
+            </button>
+          </div>
+        )}
+      </div>
 
       {registering && (
         <section className="panel register-panel" aria-labelledby="register-heading">
@@ -365,18 +371,7 @@ export function Library({
         </p>
       )}
 
-      {!registering && library.games.length === 0 && (
-        <section className="panel library-hero" aria-labelledby="first-game-heading">
-          <div className="library-hero-art" aria-hidden="true" />
-          <div className="library-hero-copy">
-            <h2 id="first-game-heading">Cadastre seu primeiro jogo</h2>
-            <p>Adicione um jogo e selecione seus arquivos para guardar uma cópia em ZIP.</p>
-            <button className="primary-button" type="button" onClick={() => setRegistering(true)}>
-              <Plus size={18} aria-hidden="true" /> Cadastrar primeiro jogo
-            </button>
-          </div>
-        </section>
-      )}
+      {!registering && library.games.length === 0 && <EmptyLibraryHero onRegister={startRegistering} />}
 
       {library.games.length > 0 && (
         <ul className="game-grid" aria-label="Jogos cadastrados">
@@ -408,9 +403,26 @@ export function Library({
               </li>
             );
           })}
+          {/* The library keeps room for more: an add tile, then empty slots that fade out. */}
+          <li className="game-slot-add">
+            <button type="button" onClick={startRegistering} disabled={registering}>
+              <span className="game-slot-art">
+                <span className="game-slot-plus" aria-hidden="true">
+                  <Plus size={22} />
+                </span>
+                Cadastrar jogo
+              </span>
+            </button>
+          </li>
+          {Array.from({ length: Math.max(0, EMPTY_SLOTS - library.games.length - 1) }, (_, i) => (
+            <li key={`slot-${i}`} className="game-slot" aria-hidden="true" style={{ '--slot': i } as CSSProperties}>
+              <span className="game-slot-art" />
+              <span className="game-slot-line" />
+              <span className="game-slot-ticks" />
+            </li>
+          ))}
         </ul>
       )}
-
     </>
   );
 }

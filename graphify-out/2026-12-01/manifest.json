@@ -1,16 +1,4 @@
 {
-  ".impeccable/decision-payload.json": {
-    "mtime": 1796129050.5293472,
-    "seen": 1796138937.596195,
-    "ast_hash": "b31d6a1fb37342b4be3c0646505b736d",
-    "semantic_hash": "b31d6a1fb37342b4be3c0646505b736d"
-  },
-  ".impeccable/hook.cache.json": {
-    "mtime": 1796165278.6982596,
-    "seen": 1796165300.661546,
-    "ast_hash": "eae9ffcc34c07905d0a8db7d1175a3d7",
-    "semantic_hash": ""
-  },
   "package.json": {
     "mtime": 1796138716.719074,
     "seen": 1796138937.596195,
@@ -24,9 +12,9 @@
     "semantic_hash": "a62b4701713b2cfdb09bb639eb3b269a"
   },
   "src/App.tsx": {
-    "mtime": 1796165180.4572823,
-    "seen": 1796165300.662582,
-    "ast_hash": "a3859fa3dc36f6b98b35e0fcb3d0f14b",
+    "mtime": 1796166397.007165,
+    "seen": 1796166836.6510065,
+    "ast_hash": "aa15ca0bb6cb3b59ed1fa9b5eab261bb",
     "semantic_hash": ""
   },
   "src/components/AccentPicker.tsx": {
@@ -54,10 +42,10 @@
     "semantic_hash": "25f5f891b3f7cb49bc5cd88d491dba8a"
   },
   "src/components/CatalogDiscovery.tsx": {
-    "mtime": 1796128195.6693432,
-    "seen": 1796138937.596195,
-    "ast_hash": "f9531f9c68a8a6750de41c17cc68f2bd",
-    "semantic_hash": "f9531f9c68a8a6750de41c17cc68f2bd"
+    "mtime": 1796166784.7989807,
+    "seen": 1796166836.6530128,
+    "ast_hash": "0d422698f01ea4b291100a08b629a065",
+    "semantic_hash": ""
   },
   "src/components/CatalogSavePaths.tsx": {
     "mtime": 1796128257.5333948,
@@ -84,15 +72,15 @@
     "semantic_hash": "a3a863c24038bcaa31d0fb462bd89e46"
   },
   "src/components/GamePage.tsx": {
-    "mtime": 1796155681.2645655,
-    "seen": 1796156309.7496514,
-    "ast_hash": "aff81e61b6f8794e3a22dba9be918a11",
+    "mtime": 1796166359.381677,
+    "seen": 1796166836.6540134,
+    "ast_hash": "3dffac1b5a9bf0833c12ffed7dc815db",
     "semantic_hash": ""
   },
   "src/components/Library.tsx": {
-    "mtime": 1796164242.2428892,
-    "seen": 1796164335.6989756,
-    "ast_hash": "7915976c74f7899e59b6df6cab31115f",
+    "mtime": 1796166357.911785,
+    "seen": 1796166836.6540134,
+    "ast_hash": "76ca99dcced78401623e512d3a0da3fa",
     "semantic_hash": ""
   },
   "src/components/RetentionControls.tsx": {
@@ -174,10 +162,10 @@
     "semantic_hash": "3cded4721c0a7d1facd7da7e1b356c15"
   },
   "src/lib/preferences.ts": {
-    "mtime": 1796128015.671294,
-    "seen": 1796138937.596195,
-    "ast_hash": "ea9d22a5eb9f12a31722dd4efeb2ce00",
-    "semantic_hash": "ea9d22a5eb9f12a31722dd4efeb2ce00"
+    "mtime": 1796166374.8253434,
+    "seen": 1796166836.6590965,
+    "ast_hash": "5f30fc00d351191713b88811121c1c0b",
+    "semantic_hash": ""
   },
   "src/lib/savePaths.ts": {
     "mtime": 1796128117.664904,
@@ -252,9 +240,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796155509.898005,
-    "seen": 1796156309.7576594,
-    "ast_hash": "fc574c4878ef25fdace418679eab53fe",
+    "mtime": 1796166112.6483264,
+    "seen": 1796166836.662437,
+    "ast_hash": "3ffb22de0541a4ac2f888add15666ab7",
     "semantic_hash": ""
   },
   "public/ludusavi-manifest-license.txt": {
@@ -262,30 +250,6 @@
     "seen": 1796138937.596195,
     "ast_hash": "fd181b0306e029c8525c7014ed147452",
     "semantic_hash": "fd181b0306e029c8525c7014ed147452"
-  },
-  ".claude/launch.json": {
-    "mtime": 1796138857.0909433,
-    "seen": 1796139217.0298038,
-    "ast_hash": "657cec72356bc372d023c1b20d210591",
-    "semantic_hash": ""
-  },
-  ".claude/settings.json": {
-    "mtime": 1796139193.82251,
-    "seen": 1796139217.0298038,
-    "ast_hash": "daa1bbe95910cf49307a3aa9396ec524",
-    "semantic_hash": ""
-  },
-  ".claude/skills/frontend-design/LICENSE.txt": {
-    "mtime": 1796138968.8044586,
-    "seen": 1796139217.040808,
-    "ast_hash": "2ee41112a44fe7014dce33e26468ba93",
-    "semantic_hash": ""
-  },
-  ".claude/skills/frontend-design/SKILL.md": {
-    "mtime": 1796138968.790931,
-    "seen": 1796139217.040808,
-    "ast_hash": "7d6df6b2e98e38f8b86046325dc6afd0",
-    "semantic_hash": ""
   },
   "CLAUDE.md": {
     "mtime": 1796139217.347463,
@@ -2376,9 +2340,9 @@
     "semantic_hash": ""
   },
   "src/components/LoginScreen.tsx": {
-    "mtime": 1796155413.4493172,
-    "seen": 1796156309.7496514,
-    "ast_hash": "c1150d2671bd70fc43c15ddca4b90b66",
+    "mtime": 1796165533.154032,
+    "seen": 1796166836.6540134,
+    "ast_hash": "9d13564cc030d679cebc3e02fb171f7a",
     "semantic_hash": ""
   },
   "src/components/AuthForm.tsx": {
@@ -2391,12 +2355,6 @@
     "mtime": 1796143514.3387709,
     "seen": 1796143561.1929104,
     "ast_hash": "9e512f153e67030673ef01d86f805016",
-    "semantic_hash": ""
-  },
-  ".impeccable/design.json": {
-    "mtime": 1796156276.593706,
-    "seen": 1796156309.7466314,
-    "ast_hash": "37ba7b8d2e34e58ba7983b753925df4d",
     "semantic_hash": ""
   },
   "src/components/BackupBarcode.tsx": {
@@ -2412,45 +2370,15 @@
     "semantic_hash": ""
   },
   "src/world.css": {
-    "mtime": 1796165156.0582,
-    "seen": 1796165300.6724517,
-    "ast_hash": "0e2cf661fb87e94dad98fd42d7b64581",
-    "semantic_hash": ""
-  },
-  ".impeccable/surfaces/src-app-tsx.md": {
-    "mtime": 1796144387.6999016,
-    "seen": 1796156309.7576594,
-    "ast_hash": "b517f3295f151c820c0aeb4d2f84a522",
+    "mtime": 1796166401.8579278,
+    "seen": 1796166836.6601396,
+    "ast_hash": "115ef9f26b1e49473ee2831f4b853786",
     "semantic_hash": ""
   },
   "DESIGN.md": {
-    "mtime": 1796165294.703182,
-    "seen": 1796165300.6745472,
-    "ast_hash": "530da0813865726d355fb70fba20d91b",
-    "semantic_hash": ""
-  },
-  ".impeccable/reference/ikeda-board.webp": {
-    "mtime": 1796144336.145015,
-    "seen": 1796156309.7576594,
-    "ast_hash": "08a8825ee0831266e986ca6188774cc2",
-    "semantic_hash": ""
-  },
-  ".impeccable/reference/ikeda-hero.webp": {
-    "mtime": 1796144339.524254,
-    "seen": 1796156309.7576594,
-    "ast_hash": "f45e9d25efc5a762c0bed106b9fbaaa2",
-    "semantic_hash": ""
-  },
-  "previa-visual/1-login.jpg": {
-    "mtime": 1796163964.1769328,
-    "seen": 1796164335.7099738,
-    "ast_hash": "63d66999a4a6a148dec82a6f4eb4715e",
-    "semantic_hash": ""
-  },
-  "previa-visual/app-preview.tsx": {
-    "mtime": 1796165180.584561,
-    "seen": 1796165300.661546,
-    "ast_hash": "fa5c593c02d0ea89eded0a1a21bf16af",
+    "mtime": 1796166442.4073257,
+    "seen": 1796166836.6613843,
+    "ast_hash": "a6726e02081ecd3ba4d10494e4b70cf8",
     "semantic_hash": ""
   },
   "src/components/GridBackground.tsx": {
@@ -2459,70 +2387,58 @@
     "ast_hash": "75de50b8f5504d8ce4163c921fd3586b",
     "semantic_hash": ""
   },
-  "previa-visual/app-preview.html": {
-    "mtime": 1796165180.5312874,
-    "seen": 1796165300.6755457,
-    "ast_hash": "5c2d02f6ff28489c45b1445187799d3b",
+  "src/components/BarcodeWordmark.tsx": {
+    "mtime": 1796165656.5889773,
+    "seen": 1796166836.6530128,
+    "ast_hash": "da8f99ef58757ca3171a93700305b3c5",
     "semantic_hash": ""
   },
-  "previa-visual/fundos.html": {
-    "mtime": 1796164827.4224448,
-    "seen": 1796165300.6755457,
-    "ast_hash": "6120efb4d50f4e07edb05b04a7cc09e5",
+  "src/components/SaveSuggestions.tsx": {
+    "mtime": 1796166354.9299603,
+    "seen": 1796166836.6550133,
+    "ast_hash": "335c4bb1c8145ea70cbda68536aeaa3c",
     "semantic_hash": ""
   },
-  "previa-visual/login-sugestoes.html": {
-    "mtime": 1796165278.4264066,
-    "seen": 1796165300.6755457,
-    "ast_hash": "3df843cedf51e4a9a9e655c85b49455c",
+  "README.md": {
+    "mtime": 1796166820.709107,
+    "seen": 1796166836.662437,
+    "ast_hash": "b16bc721b498b86b7053740e0326ed26",
     "semantic_hash": ""
   },
-  "previa-visual/app-novo/1440x900.png": {
-    "mtime": 1796165194.0382535,
-    "seen": 1796165300.6765466,
-    "ast_hash": "2805f6e4abc1a35c536eba33022c076e",
+  "prints/01-login.png": {
+    "mtime": 1796166200.5813036,
+    "seen": 1796166836.662437,
+    "ast_hash": "ccb02df9221fb7720db44f013ecedf64",
     "semantic_hash": ""
   },
-  "previa-visual/app-novo/390x844.png": {
-    "mtime": 1796165195.6353028,
-    "seen": 1796165300.6765466,
-    "ast_hash": "f52082843ffd9fa5dffd1e4a2a4272f5",
+  "prints/02-biblioteca.png": {
+    "mtime": 1796166200.6187606,
+    "seen": 1796166836.662437,
+    "ast_hash": "17d9200ccc58251909c9d516fd4fdc15",
     "semantic_hash": ""
   },
-  "previa-visual/fundo-1/1440x900.png": {
-    "mtime": 1796164836.7460144,
-    "seen": 1796165300.6765466,
-    "ast_hash": "c9fd476c94f7bffa569285de1a6ca893",
+  "prints/03-pagina-do-jogo.png": {
+    "mtime": 1796166809.669618,
+    "seen": 1796166836.662437,
+    "ast_hash": "2fcfebdd36fabc4017e00bd25220c115",
     "semantic_hash": ""
   },
-  "previa-visual/fundo-2/1440x900.png": {
-    "mtime": 1796164840.7697003,
-    "seen": 1796165300.6765466,
-    "ast_hash": "5a5bc2599d5794844ab89cdd9c4c7433",
+  "prints/04-catalogo.png": {
+    "mtime": 1796166809.7053564,
+    "seen": 1796166836.662437,
+    "ast_hash": "169abd386d0de58857097ff5d800f219",
     "semantic_hash": ""
   },
-  "previa-visual/fundo-3/1440x900.png": {
-    "mtime": 1796164844.05426,
-    "seen": 1796165300.6765466,
-    "ast_hash": "f62db6141fe99f6751ddb4e43c7215e3",
+  "prints/05-login-celular.png": {
+    "mtime": 1796166809.7394738,
+    "seen": 1796166836.662437,
+    "ast_hash": "6553038fb2e463b509f944fb6d319baf",
     "semantic_hash": ""
   },
-  "previa-visual/login-1/1440x900.png": {
-    "mtime": 1796165260.2594578,
-    "seen": 1796165300.6765466,
-    "ast_hash": "6b53fcb5171aa87dc32072e663ff21fc",
-    "semantic_hash": ""
-  },
-  "previa-visual/login-2/1440x900.png": {
-    "mtime": 1796165281.5661182,
-    "seen": 1796165300.6765466,
-    "ast_hash": "0ae1a161edc387d5586cbfb5ebe8ea01",
-    "semantic_hash": ""
-  },
-  "previa-visual/login-3/1440x900.png": {
-    "mtime": 1796165283.6929827,
-    "seen": 1796165300.6765466,
-    "ast_hash": "88fdb831f45327214c084698ea07eece",
+  "public/og-image.png": {
+    "mtime": 1796166111.6325276,
+    "seen": 1796166836.753544,
+    "ast_hash": "e66342c74b52d5fcb57b36f5e4035a3d",
     "semantic_hash": ""
   },
   "package-lock.json": {

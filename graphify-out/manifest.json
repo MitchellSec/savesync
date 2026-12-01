@@ -1,9 +1,9 @@
 {
   "package.json": {
-    "mtime": 1796138716.719074,
-    "seen": 1796138937.596195,
-    "ast_hash": "21156edfc9e283e3f2c19fe5cfac13eb",
-    "semantic_hash": "21156edfc9e283e3f2c19fe5cfac13eb"
+    "mtime": 1796167083.3241255,
+    "seen": 1796167866.2140584,
+    "ast_hash": "d4d698d01f79e2b1843da30fe7fc5d83",
+    "semantic_hash": ""
   },
   "public/sw.js": {
     "mtime": 1796138716.573845,
@@ -78,9 +78,9 @@
     "semantic_hash": ""
   },
   "src/components/Library.tsx": {
-    "mtime": 1796166357.911785,
-    "seen": 1796166836.6540134,
-    "ast_hash": "76ca99dcced78401623e512d3a0da3fa",
+    "mtime": 1796167699.3977344,
+    "seen": 1796167866.21909,
+    "ast_hash": "f3f1c6b4d186a0757b78b0bc8403c6ff",
     "semantic_hash": ""
   },
   "src/components/RetentionControls.tsx": {
@@ -228,10 +228,10 @@
     "semantic_hash": "b97212de48526271f1e165b2da2bd3d5"
   },
   "vite.config.ts": {
-    "mtime": 1796127985.3135,
-    "seen": 1796138937.596195,
-    "ast_hash": "ae3e44ea1c09455554328b5d5c60fef3",
-    "semantic_hash": "ae3e44ea1c09455554328b5d5c60fef3"
+    "mtime": 1796167067.5646453,
+    "seen": 1796167866.2270925,
+    "ast_hash": "0200c0fa2477bc20ff11927bd1fa8937",
+    "semantic_hash": ""
   },
   "PRODUCT.md": {
     "mtime": 1796155834.5682702,
@@ -2370,15 +2370,15 @@
     "semantic_hash": ""
   },
   "src/world.css": {
-    "mtime": 1796166401.8579278,
-    "seen": 1796166836.6601396,
-    "ast_hash": "115ef9f26b1e49473ee2831f4b853786",
+    "mtime": 1796167736.2245767,
+    "seen": 1796167866.2260926,
+    "ast_hash": "0e4246aaa91103397ae71cc6a6dd12f7",
     "semantic_hash": ""
   },
   "DESIGN.md": {
-    "mtime": 1796166442.4073257,
-    "seen": 1796166836.6613843,
-    "ast_hash": "a6726e02081ecd3ba4d10494e4b70cf8",
+    "mtime": 1796167858.6946046,
+    "seen": 1796167866.2270925,
+    "ast_hash": "112fea76820fd75ff9145c0a018649ea",
     "semantic_hash": ""
   },
   "src/components/GridBackground.tsx": {
@@ -2400,9 +2400,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796166820.709107,
-    "seen": 1796166836.662437,
-    "ast_hash": "b16bc721b498b86b7053740e0326ed26",
+    "mtime": 1796167068.590019,
+    "seen": 1796167866.2270925,
+    "ast_hash": "db96b5be20c963c3abe7c7f736d2c3cb",
     "semantic_hash": ""
   },
   "prints/01-login.png": {
@@ -2441,10 +2441,22 @@
     "ast_hash": "e66342c74b52d5fcb57b36f5e4035a3d",
     "semantic_hash": ""
   },
+  "src/components/CatalogSearch.tsx": {
+    "mtime": 1796167680.572796,
+    "seen": 1796167866.2170923,
+    "ast_hash": "f6f55830266d531d2e0e526dc5f0ab42",
+    "semantic_hash": ""
+  },
+  "src/components/EmptyLibraryHero.tsx": {
+    "mtime": 1796167680.91379,
+    "seen": 1796167866.218092,
+    "ast_hash": "87f5fa8269c1e02a266bd825d0cdfdf5",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1796138486.3133836,
-    "seen": 1796139217.0428104,
-    "ast_hash": "f360c2a70a83c28fbac95acdc99f71f6",
+    "mtime": 1796167083.3683882,
+    "seen": 1796167866.3232043,
+    "ast_hash": "e81066a5e1d1208ddcc9a76cd6dadf7f",
     "semantic_hash": ""
   }
 }

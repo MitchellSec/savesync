@@ -851,3 +851,237 @@ input[type="checkbox"] {
     transition: none;
   }
 }
+
+/* ---- Library toolbar: catalog search on the left, count and "Cadastrar jogo" on the right ---- */
+.library-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1rem;
+}
+.library-toolbar-end {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.library-toolbar-end p {
+  font-variant-numeric: tabular-nums;
+}
+.catalog-search {
+  position: relative;
+  flex: 1 1 18rem;
+  max-width: 30rem;
+}
+.catalog-search input {
+  width: 100%;
+  max-width: none;
+  padding: 0.7rem 0.8rem 0.7rem 2.5rem;
+  background: #000;
+  border: 1px solid var(--rule-strong);
+  color: #fff;
+}
+.catalog-search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+.catalog-search-results {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #000;
+  border: 1px solid #fff;
+}
+.catalog-search-results [role="option"] {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.45rem 0.6rem;
+  cursor: pointer;
+}
+.catalog-search-results [role="option"] .game-art {
+  width: 2.4rem;
+  outline: 0;
+}
+.catalog-search-results strong {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+.catalog-search-results small {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.catalog-search-results [aria-selected="true"] {
+  background: #fff;
+  color: #000;
+}
+.catalog-search-results [aria-selected="true"] small {
+  color: rgb(0 0 0 / 0.7);
+}
+.catalog-search-empty {
+  padding: 0.8rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---- Empty library: a tilted wall of covers fading in from the right, behind the promise ---- */
+.empty-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(26rem, 60vh, 34rem);
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid var(--rule-strong);
+}
+.empty-hero-wall {
+  position: absolute;
+  inset: -3rem -4rem;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.6rem;
+  opacity: 0.5;
+  transform: rotate(-8deg);
+  animation: wall-drift 60s linear infinite alternate;
+}
+.empty-hero-wall img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.empty-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, #000 0%, #000 34%, rgb(0 0 0 / 0.55) 62%, rgb(0 0 0 / 0.2) 100%);
+}
+.empty-hero-copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: start;
+  gap: 1.2rem;
+  max-width: 32rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+.empty-hero-copy h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 740;
+  letter-spacing: -0.05em;
+  line-height: 1.02;
+}
+.empty-hero-copy p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+@keyframes wall-drift {
+  from {
+    transform: rotate(-8deg) translateY(0);
+  }
+  to {
+    transform: rotate(-8deg) translateY(-6%);
+  }
+}
+@media (width <= 760px) {
+  .empty-hero::after {
+    background: linear-gradient(0deg, #000 0%, #000 45%, rgb(0 0 0 / 0.4) 100%);
+  }
+  .empty-hero-wall {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* ---- Library grid after the first game: an add tile, then empty slots that fade out ---- */
+.game-slot,
+.game-slot-add button {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding: 0.55rem 0.55rem 0.7rem;
+}
+.game-slot {
+  opacity: calc(1 - var(--slot, 0) * 0.08);
+}
+.game-slot-art {
+  display: block;
+  aspect-ratio: 2 / 3;
+  border: 1px dashed rgb(255 255 255 / 0.22);
+}
+.game-slot-line {
+  display: block;
+  width: 65%;
+  height: 0.7rem;
+  background: rgb(255 255 255 / 0.08);
+}
+.game-slot:nth-child(even) .game-slot-line {
+  width: 45%;
+}
+.game-slot-ticks {
+  display: block;
+  height: 1.4rem;
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.18) 0 1px, transparent 1px 6px);
+}
+.game-slot-add button {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+}
+.game-slot-add .game-slot-art {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.8rem;
+  border: 1px solid var(--accent);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-align: center;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+.game-slot-plus {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  background: var(--accent);
+  color: var(--accent-ink, #000);
+}
+.game-slot-add button:hover:not(:disabled) .game-slot-art {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+.game-slot-add button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+@media (prefers-reduced-motion: reduce) {
+  .empty-hero-wall {
+    animation: none;
+  }
+  .game-slot-add .game-slot-art {
+    transition: none;
+  }
+}
