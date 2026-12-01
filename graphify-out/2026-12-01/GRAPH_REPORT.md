@@ -1,13 +1,13 @@
 # Graph Report - SaveSync  (2026-12-01)
 
 ## Corpus Check
-- 56 files · ~44,171 words
+- 58 files · ~47,842 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 2, .woff2 2, .example 1)
 
 ## Summary
-- 452 nodes · 1031 edges · 17 communities (14 shown, 3 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 26 edges (avg confidence: 0.85)
+- 466 nodes · 1059 edges · 18 communities (15 shown, 3 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 27 edges (avg confidence: 0.85)
 - Token cost: 92,058 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -28,12 +28,13 @@
 - Frontend Design
 - db.ts
 - types.d.ts
+- GridBackground
 
 ## God Nodes (most connected - your core abstractions)
 1. `withStore()` - 29 edges
-2. `react` - 25 edges
-3. `Library()` - 24 edges
-4. `MainApp()` - 21 edges
+2. `react` - 26 edges
+3. `MainApp()` - 24 edges
+4. `Library()` - 24 edges
 5. `runSync()` - 20 edges
 6. `AuthForm()` - 18 edges
 7. `backupErrorMessage()` - 17 edges
@@ -46,12 +47,12 @@
   CLAUDE.md → src/lib/backups.ts
 - `graphify` --references--> `runSync()`  [INFERRED]
   CLAUDE.md → src/lib/cloud.ts
+- `getStoredGame()` --calls--> `withStore()`  [EXTRACTED]
+  src/lib/games.ts → src/lib/db.ts
 - `Ludusavi Manifest` --references--> `MIT License (Ludusavi Manifest)`  [EXTRACTED]
   PRODUCT.md → public/ludusavi-manifest-license.txt
 - `index.html App Shell` --implements--> `Brazilian Portuguese Interface Copy`  [INFERRED]
   index.html → PRODUCT.md
-- `App()` --calls--> `setActiveAccount()`  [EXTRACTED]
-  src/App.tsx → src/lib/db.ts
 
 ## Import Cycles
 - None detected.
@@ -61,23 +62,23 @@
 - **Cross-PC library continuity** — product_google_sign_in, product_supabase_cloud_sync, product_savesync_file_export, product_principle_same_library_everywhere [INFERRED 0.75]
 - **Backup lifecycle (backup, retention, trash, restore)** — product_backup_zip_sha256, product_backup_limits, product_retention_limit, product_trash, product_manual_restore [INFERRED 0.85]
 
-## Communities (17 total, 3 thin omitted)
+## Communities (18 total, 3 thin omitted)
 
 ### Community 0 - "Backups e Histórico"
 Cohesion: 0.08
-Nodes (59): BackupBarcode(), placeBars(), Props, BackupControls(), createBackup(), onFilesPicked(), BackupControlsProps, BackupHistory() (+51 more)
+Nodes (55): BackupBarcode(), placeBars(), Props, BackupControls(), createBackup(), onFilesPicked(), BackupControlsProps, BackupHistory() (+47 more)
 
 ### Community 1 - "Library.tsx"
 Cohesion: 0.06
-Nodes (55): lucide-react, react, RestoreGuide(), CatalogDiscovery(), CatalogDiscoveryProps, CatalogSavePaths(), CatalogSavePathsProps, DetectedFolder (+47 more)
+Nodes (59): react, RestoreGuide(), CatalogDiscovery(), CatalogDiscoveryProps, CatalogSavePaths(), CatalogSavePathsProps, DetectedFolder, CoverPicker() (+51 more)
 
 ### Community 2 - "Nuvem Supabase"
 Cohesion: 0.08
-Nodes (53): graphify, @supabase/supabase-js@^2.120.0, @supabase/supabase-js, AuthForm(), checkEmail(), checkNewPassword(), go(), run() (+45 more)
+Nodes (52): graphify, AuthForm(), checkEmail(), checkNewPassword(), go(), run(), submit(), AuthMode (+44 more)
 
 ### Community 3 - "Shell do App"
-Cohesion: 0.07
-Nodes (40): App(), APP_VERSION, dateTime, MainApp(), recordTransfer(), Preferences, scanIn(), SECTION_DESCRIPTIONS (+32 more)
+Cohesion: 0.06
+Nodes (45): react-dom@^19.0.0, react-dom, App(), APP_VERSION, dateTime, MainApp(), recordTransfer(), NAV_SECTIONS (+37 more)
 
 ### Community 4 - "Produto e Página"
 Cohesion: 0.07
@@ -85,11 +86,11 @@ Nodes (28): Dark Color Scheme (theme #09090a), index.html App Shell, Open Graph 
 
 ### Community 5 - "Transferência .savesync"
 Cohesion: 0.13
-Nodes (37): TransferPanel(), confirmImport(), runExport(), verify(), TransferPanelProps, downloadBlob(), sha256(), checksumOf() (+29 more)
+Nodes (36): TransferPanel(), confirmImport(), runExport(), verify(), TransferPanelProps, downloadBlob(), sha256(), checksumOf() (+28 more)
 
 ### Community 6 - "Dependências npm"
 Cohesion: 0.09
-Nodes (27): dependencies, fflate@^0.8.2, lucide-react@^1.85.0, react@^19.0.0, react-dom@^19.0.0, devDependencies, @types/react@^19.0.0, @types/react-dom@^19.0.0 (+19 more)
+Nodes (28): dependencies, fflate@^0.8.2, lucide-react@^1.85.0, react@^19.0.0, @supabase/supabase-js@^2.120.0, devDependencies, @types/react@^19.0.0, @types/react-dom@^19.0.0 (+20 more)
 
 ### Community 7 - "Fundo Animado"
 Cohesion: 0.26
@@ -119,25 +120,29 @@ Nodes (12): NoAccountLibraryNotice(), move(), Props, accountDbName(), countNoAcc
 Cohesion: 0.22
 Nodes (6): FileSystemDirectoryHandle, FileSystemHandle, FileSystemHandlePermissionDescriptor, react, InputHTMLAttributes, Window
 
+### Community 17 - "GridBackground"
+Cohesion: 0.46
+Nodes (7): ease(), GridBackground(), drawBase(), paint(), run(), stop(), tick()
+
 ## Knowledge Gaps
 - **12 isolated node(s):** `Accent Color Theme Picker`, `Neon Green #A6FF00 Brand Color`, `#root Mount Point`, `manifest.webmanifest (PWA)`, `Dark Color Scheme (theme #09090a)` (+7 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 146 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 149 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `Library.tsx` to `Backups e Histórico`, `Nuvem Supabase`, `Shell do App`, `Transferência .savesync`, `Dependências npm`, `Fundo Animado`, `db.ts`, `types.d.ts`?**
-  _High betweenness centrality (0.244) - this node is a cross-community bridge._
+- **Why does `react` connect `Library.tsx` to `Backups e Histórico`, `Nuvem Supabase`, `Shell do App`, `Transferência .savesync`, `Dependências npm`, `Fundo Animado`, `db.ts`, `types.d.ts`, `GridBackground`?**
+  _High betweenness centrality (0.240) - this node is a cross-community bridge._
 - **What connects `Accent Color Theme Picker`, `Neon Green #A6FF00 Brand Color`, `#root Mount Point` to the rest of the system?**
   _12 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Backups e Histórico` be split into smaller, more focused modules?**
-  _Cohesion score 0.07502131287297528 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08134920634920635 - nodes in this community are weakly interconnected._
 - **Why does `index.html App Shell` connect `Produto e Página` to `Shell do App`?**
-  _High betweenness centrality (0.069) - this node is a cross-community bridge._
+  _High betweenness centrality (0.068) - this node is a cross-community bridge._
 - **Should `Library.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.06376811594202898 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.058738738738738736 - nodes in this community are weakly interconnected._
 - **Should `Nuvem Supabase` be split into smaller, more focused modules?**
-  _Cohesion score 0.07743496672716274 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07957393483709273 - nodes in this community are weakly interconnected._
 - **Should `Shell do App` be split into smaller, more focused modules?**
-  _Cohesion score 0.07474600870827286 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06327683615819209 - nodes in this community are weakly interconnected._

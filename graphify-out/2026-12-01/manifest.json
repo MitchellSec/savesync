@@ -6,9 +6,9 @@
     "semantic_hash": "b31d6a1fb37342b4be3c0646505b736d"
   },
   ".impeccable/hook.cache.json": {
-    "mtime": 1796164310.8129117,
-    "seen": 1796164335.6949763,
-    "ast_hash": "82b943cc9a30ac0f9b36e3a3168097ee",
+    "mtime": 1796165278.6982596,
+    "seen": 1796165300.661546,
+    "ast_hash": "eae9ffcc34c07905d0a8db7d1175a3d7",
     "semantic_hash": ""
   },
   "package.json": {
@@ -24,9 +24,9 @@
     "semantic_hash": "a62b4701713b2cfdb09bb639eb3b269a"
   },
   "src/App.tsx": {
-    "mtime": 1796164310.5479288,
-    "seen": 1796164335.6949763,
-    "ast_hash": "20b8dc55d97c83f5513839eafeda3024",
+    "mtime": 1796165180.4572823,
+    "seen": 1796165300.662582,
+    "ast_hash": "a3859fa3dc36f6b98b35e0fcb3d0f14b",
     "semantic_hash": ""
   },
   "src/components/AccentPicker.tsx": {
@@ -2412,9 +2412,9 @@
     "semantic_hash": ""
   },
   "src/world.css": {
-    "mtime": 1796164261.627281,
-    "seen": 1796164335.7059746,
-    "ast_hash": "a168102f68dd8af9e918a5388af365a1",
+    "mtime": 1796165156.0582,
+    "seen": 1796165300.6724517,
+    "ast_hash": "0e2cf661fb87e94dad98fd42d7b64581",
     "semantic_hash": ""
   },
   ".impeccable/surfaces/src-app-tsx.md": {
@@ -2424,9 +2424,9 @@
     "semantic_hash": ""
   },
   "DESIGN.md": {
-    "mtime": 1796164328.6556377,
-    "seen": 1796164335.707975,
-    "ast_hash": "a0eba5919dbed6d0d33cca92fc28d23e",
+    "mtime": 1796165294.703182,
+    "seen": 1796165300.6745472,
+    "ast_hash": "530da0813865726d355fb70fba20d91b",
     "semantic_hash": ""
   },
   ".impeccable/reference/ikeda-board.webp": {
@@ -2445,6 +2445,84 @@
     "mtime": 1796163964.1769328,
     "seen": 1796164335.7099738,
     "ast_hash": "63d66999a4a6a148dec82a6f4eb4715e",
+    "semantic_hash": ""
+  },
+  "previa-visual/app-preview.tsx": {
+    "mtime": 1796165180.584561,
+    "seen": 1796165300.661546,
+    "ast_hash": "fa5c593c02d0ea89eded0a1a21bf16af",
+    "semantic_hash": ""
+  },
+  "src/components/GridBackground.tsx": {
+    "mtime": 1796165109.621534,
+    "seen": 1796165300.6655478,
+    "ast_hash": "75de50b8f5504d8ce4163c921fd3586b",
+    "semantic_hash": ""
+  },
+  "previa-visual/app-preview.html": {
+    "mtime": 1796165180.5312874,
+    "seen": 1796165300.6755457,
+    "ast_hash": "5c2d02f6ff28489c45b1445187799d3b",
+    "semantic_hash": ""
+  },
+  "previa-visual/fundos.html": {
+    "mtime": 1796164827.4224448,
+    "seen": 1796165300.6755457,
+    "ast_hash": "6120efb4d50f4e07edb05b04a7cc09e5",
+    "semantic_hash": ""
+  },
+  "previa-visual/login-sugestoes.html": {
+    "mtime": 1796165278.4264066,
+    "seen": 1796165300.6755457,
+    "ast_hash": "3df843cedf51e4a9a9e655c85b49455c",
+    "semantic_hash": ""
+  },
+  "previa-visual/app-novo/1440x900.png": {
+    "mtime": 1796165194.0382535,
+    "seen": 1796165300.6765466,
+    "ast_hash": "2805f6e4abc1a35c536eba33022c076e",
+    "semantic_hash": ""
+  },
+  "previa-visual/app-novo/390x844.png": {
+    "mtime": 1796165195.6353028,
+    "seen": 1796165300.6765466,
+    "ast_hash": "f52082843ffd9fa5dffd1e4a2a4272f5",
+    "semantic_hash": ""
+  },
+  "previa-visual/fundo-1/1440x900.png": {
+    "mtime": 1796164836.7460144,
+    "seen": 1796165300.6765466,
+    "ast_hash": "c9fd476c94f7bffa569285de1a6ca893",
+    "semantic_hash": ""
+  },
+  "previa-visual/fundo-2/1440x900.png": {
+    "mtime": 1796164840.7697003,
+    "seen": 1796165300.6765466,
+    "ast_hash": "5a5bc2599d5794844ab89cdd9c4c7433",
+    "semantic_hash": ""
+  },
+  "previa-visual/fundo-3/1440x900.png": {
+    "mtime": 1796164844.05426,
+    "seen": 1796165300.6765466,
+    "ast_hash": "f62db6141fe99f6751ddb4e43c7215e3",
+    "semantic_hash": ""
+  },
+  "previa-visual/login-1/1440x900.png": {
+    "mtime": 1796165260.2594578,
+    "seen": 1796165300.6765466,
+    "ast_hash": "6b53fcb5171aa87dc32072e663ff21fc",
+    "semantic_hash": ""
+  },
+  "previa-visual/login-2/1440x900.png": {
+    "mtime": 1796165281.5661182,
+    "seen": 1796165300.6765466,
+    "ast_hash": "0ae1a161edc387d5586cbfb5ebe8ea01",
+    "semantic_hash": ""
+  },
+  "previa-visual/login-3/1440x900.png": {
+    "mtime": 1796165283.6929827,
+    "seen": 1796165300.6765466,
+    "ast_hash": "88fdb831f45327214c084698ea07eece",
     "semantic_hash": ""
   },
   "package-lock.json": {

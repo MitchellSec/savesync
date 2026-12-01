@@ -51,16 +51,17 @@ export function CatalogDiscovery({ onChoose, disabled, embedded = false }: Catal
   }
 
   return (
-    <section className="discovery" aria-labelledby="discovery-heading">
-      <div className="discovery-bar">
-        <div className="section-icon">
-          <Search size={21} aria-hidden="true" />
-        </div>
-        <div className="discovery-copy">
-          <h2 id="discovery-heading">Encontrar jogos e saves</h2>
-          <p>Pesquise um título e consulte os caminhos de saves disponíveis.</p>
-        </div>
-        {!embedded && (
+    // Embedded, the page heading above already names the catalog, so the bar is left out.
+    <section className="discovery" {...(embedded ? { 'aria-label': 'Catálogo de jogos' } : { 'aria-labelledby': 'discovery-heading' })}>
+      {!embedded && (
+        <div className="discovery-bar">
+          <div className="section-icon">
+            <Search size={21} aria-hidden="true" />
+          </div>
+          <div className="discovery-copy">
+            <h2 id="discovery-heading">Encontrar jogos e saves</h2>
+            <p>Pesquise um título e consulte os caminhos de saves disponíveis.</p>
+          </div>
           <button
             className="secondary-button"
             type="button"
@@ -71,8 +72,8 @@ export function CatalogDiscovery({ onChoose, disabled, embedded = false }: Catal
             {open ? 'Fechar busca' : 'Abrir catálogo'}
             <ChevronDown size={16} aria-hidden="true" />
           </button>
-        )}
-      </div>
+        </div>
+      )}
 
       <div id="discovery-content" className="panel" hidden={!open}>
         <div className="settings-form catalog">

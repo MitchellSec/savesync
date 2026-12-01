@@ -10,7 +10,7 @@
   <a href="https://savevault-six.vercel.app"><strong>Abrir o app</strong></a>
 </p>
 
-![Tela de login do SaveSync: o nome do app desenhado como um código de barras sendo lido](docs/screenshots/login.png)
+![Tela de login do SaveSync: o nome do app desenhado como um código de barras sendo lido](prints/01-login.png)
 
 ## O problema
 
@@ -24,9 +24,37 @@ Quem joga no PC perde progresso ao formatar a máquina, trocar de computador ou 
 - **Nuvem por conta.** Jogos, capas e backups sincronizam com a conta do jogador, então a biblioteca aparece em qualquer PC em que ele entrar.
 - **Transferência sem nuvem.** Exporte e importe a biblioteca inteira com um arquivo `.savesync`.
 
-![Biblioteca com capas de jogos e o histórico de backups de cada um em código de barras](docs/screenshots/biblioteca.png)
+## Prints
 
-<sub>Print da interface real com uma biblioteca de demonstração. As capas pertencem aos respectivos estúdios e editoras.</sub>
+Todas as imagens ficam na pasta [`prints/`](prints).
+
+**Biblioteca**: cada jogo com a capa e o histórico de backups em código de barras.
+
+![Biblioteca com capas de jogos e o histórico de backups de cada um em código de barras](prints/02-biblioteca.png)
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Página do jogo</strong><br />
+      Backups do jogo e o botão <em>Sugestões</em>, que mostra onde ele guarda os saves.
+    </td>
+    <td width="50%">
+      <strong>Catálogo</strong><br />
+      Busca entre ~340 jogos com os caminhos de save, dentro de Configurações.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="prints/03-pagina-do-jogo.png" alt="Página do jogo Hades com o histórico em código de barras e o botão Sugestões aberto" /></td>
+    <td><img src="prints/04-catalogo.png" alt="Aba Catálogo em Configurações mostrando a pasta de saves de um jogo" /></td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>No celular</strong><br />
+  <img src="prints/05-login-celular.png" width="300" alt="Tela de login do SaveSync no celular" />
+</p>
+
+<sub>Os prints da biblioteca, da página do jogo e do catálogo são da interface real com uma biblioteca de demonstração. As capas pertencem aos respectivos estúdios e editoras.</sub>
 
 ## Design
 
