@@ -1,15 +1,16 @@
 import { withStore } from './db';
 
-export type Section = 'library' | 'history' | 'sync' | 'settings';
+export type Section = 'library' | 'history' | 'sync' | 'catalog' | 'settings';
 
 export const SECTION_LABELS: Record<Section, string> = {
   library: 'Biblioteca',
   history: 'Backups',
   sync: 'Sincronização',
+  catalog: 'Catálogo',
   settings: 'Configurações',
 };
 
-export const SECTIONS: Section[] = ['library', 'history', 'sync', 'settings'];
+export const SECTIONS: Section[] = ['library', 'history', 'sync', 'catalog', 'settings'];
 export const DEFAULT_SECTION: Section = 'library';
 
 export interface TransferRecord {

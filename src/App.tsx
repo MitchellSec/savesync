@@ -7,6 +7,7 @@ import {
   PanelLeftOpen,
   RefreshCw,
   RotateCcwClock,
+  Search,
   Settings2,
   type LucideIcon,
 } from 'lucide-react';
@@ -22,7 +23,9 @@ import {
   type TransferRecord,
 } from './lib/preferences';
 import { AccentPicker } from './components/AccentPicker';
+import { CatalogDiscovery } from './components/CatalogDiscovery';
 import { CloudPanel } from './components/CloudPanel';
+import type { CatalogGame } from './lib/catalog';
 import { GridBackground } from './components/GridBackground';
 import { LoginScreen } from './components/LoginScreen';
 import { NoAccountLibraryNotice } from './components/NoAccountLibraryNotice';
@@ -41,6 +44,7 @@ const SECTION_ICONS: Record<Section, LucideIcon> = {
   library: LibraryBig,
   history: RotateCcwClock,
   sync: RefreshCw,
+  catalog: Search,
   settings: Settings2,
 };
 
@@ -48,17 +52,19 @@ const SECTION_DESCRIPTIONS: Record<Section, string> = {
   library: 'Organize seus jogos e crie backups dos seus saves.',
   history: 'Acesse e baixe os backups deste navegador.',
   sync: 'Guarde seus saves na nuvem ou transfira a biblioteca com um arquivo .savesync.',
+  catalog: 'Pesquise um jogo e veja onde ele guarda os saves.',
   settings: 'Ajuste as preferências do aplicativo neste dispositivo.',
 };
 
-/** The rail shows only these two; backups and sync are tabs inside settings. */
+/** The rail shows only these two; backups, sync and the catalog are tabs inside settings. */
 const NAV_SECTIONS: Section[] = ['library', 'settings'];
 type SettingsTab = Exclude<Section, 'library'>;
-const SETTINGS_TABS: SettingsTab[] = ['settings', 'history', 'sync'];
+const SETTINGS_TABS: SettingsTab[] = ['settings', 'history', 'sync', 'catalog'];
 const SETTINGS_TAB_INFO: Record<SettingsTab, { label: string; icon: LucideIcon }> = {
   settings: { label: 'Geral', icon: Settings2 },
   history: { label: 'Backups', icon: RotateCcwClock },
   sync: { label: 'Sincronização', icon: RefreshCw },
+  catalog: { label: 'Catálogo', icon: Search },
 };
 
 const dateTime = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
@@ -124,6 +130,7 @@ export function MainApp({ cloud }: { cloud: ReturnType<typeof useCloudSession> }
   const pageHeading = useRef<HTMLHeadingElement>(null);
   const workspace = useRef<HTMLElement>(null);
   const keepFocus = useRef(false);
+  const [catalogRequest, setCatalogRequest] = useState<CatalogGame>();
   const session = cloud.status === 'signed-in' ? cloud.session : undefined;
   const [syncing, setSyncing] = useState(false);
   const [lastSync, setLastSync] = useState<number>();
@@ -378,6 +385,8 @@ export function MainApp({ cloud }: { cloud: ReturnType<typeof useCloudSession> }
             revision={backupRevision}
             onBackupChanged={() => setBackupRevision((r) => r + 1)}
             syncedAt={lastSync}
+            catalogRequest={catalogRequest}
+            onCatalogRequestHandled={() => setCatalogRequest(undefined)}
           />
         </div>
 
@@ -418,6 +427,18 @@ export function MainApp({ cloud }: { cloud: ReturnType<typeof useCloudSession> }
             <RefreshCw size={17} aria-hidden="true" /> Transferir biblioteca
           </button>
         </section>
+
+        {section === 'catalog' && (
+          <CatalogDiscovery
+            embedded
+            disabled={false}
+            onChoose={(game) => {
+              // Picking a game opens its registration, filled in, in the library.
+              setCatalogRequest(game);
+              navigate('library');
+            }}
+          />
+        )}
 
         <div hidden={section !== 'sync'}>
           <CloudPanel

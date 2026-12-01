@@ -8,6 +8,8 @@ import { CoverPicker } from './CoverPicker';
 import { BackupBarcode } from './BackupBarcode';
 import { GameArt } from './GameArt';
 import { RetentionControls } from './RetentionControls';
+import { SaveSuggestions } from './SaveSuggestions';
+import { SavePathList } from './SavePathList';
 
 type Tab = 'backups' | 'restore' | 'settings';
 
@@ -20,6 +22,8 @@ const TABS: Record<Tab, { label: string; icon: LucideIcon }> = {
 interface GamePageProps {
   game: Game;
   catalogId?: string;
+  /** Where the catalog says this game keeps its saves on Windows, offered as suggestions. */
+  saveLocations?: { hint: string }[];
   revision: number;
   onBack: () => void;
   onBackupChanged: () => void;
@@ -30,7 +34,7 @@ interface GamePageProps {
   syncedAt?: number;
 }
 
-export function GamePage({ game, catalogId, revision, onBack, onBackupChanged, onCoverChanged, onFolderLinked, backups, syncedAt }: GamePageProps) {
+export function GamePage({ game, catalogId, saveLocations, revision, onBack, onBackupChanged, onCoverChanged, onFolderLinked, backups, syncedAt }: GamePageProps) {
   const [tab, setTab] = useState<Tab>('backups');
   const [directory, setDirectory] = useState<FileSystemDirectoryHandle>();
   const [linking, setLinking] = useState(false);
@@ -118,6 +122,16 @@ export function GamePage({ game, catalogId, revision, onBack, onBackupChanged, o
         <>
           <section className="panel" aria-label="Criar backup">
             <BackupControls game={game} directory={directory} onCreated={onBackupChanged} />
+            {!!saveLocations?.length && (
+              <SaveSuggestions>
+                <section className="catalog-details" aria-label={`Pastas de saves de ${game.name}`}>
+                  <h3 className="catalog-paths-label">
+                    <FolderOpen size={17} aria-hidden="true" /> Saves no Windows · {game.name}
+                  </h3>
+                  <SavePathList locations={saveLocations} />
+                </section>
+              </SaveSuggestions>
+            )}
           </section>
           <BackupHistory gameId={game.id} revision={revision} onChanged={onBackupChanged} />
         </>

@@ -6,7 +6,7 @@ import { backupErrorMessage, listBackups, registerGameWithBackup } from '../lib/
 import { findCatalogId, suggestCovers, useCatalog, type CatalogGame } from '../lib/catalog';
 import { storageErrorMessage } from '../lib/preferences';
 import { BackupBarcode } from './BackupBarcode';
-import { CatalogDiscovery } from './CatalogDiscovery';
+import { SaveSuggestions } from './SaveSuggestions';
 import { CatalogSavePaths, type DetectedFolder } from './CatalogSavePaths';
 import { CoverPicker } from './CoverPicker';
 import { GameArt } from './GameArt';
@@ -25,13 +25,25 @@ interface LibraryProps {
   onBackupChanged: () => void;
   /** Last successful cloud sync; copies made before it are already in the cloud. */
   syncedAt?: number;
+  /** A game picked in the settings catalog: opens the registration form filled with it. */
+  catalogRequest?: CatalogGame;
+  onCatalogRequestHandled?: () => void;
 }
 
 function sortByName(games: Game[]): Game[] {
   return games.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
 }
 
-export function Library({ selectedId, onSelect, onClose, revision, onBackupChanged, syncedAt }: LibraryProps) {
+export function Library({
+  selectedId,
+  onSelect,
+  onClose,
+  revision,
+  onBackupChanged,
+  syncedAt,
+  catalogRequest,
+  onCatalogRequestHandled,
+}: LibraryProps) {
   const folderInput = useRef<HTMLInputElement>(null);
   const [library, setLibrary] = useState<LibraryState>({ state: 'loading' });
   const [reloadKey, setReloadKey] = useState(0);
@@ -45,8 +57,12 @@ export function Library({ selectedId, onSelect, onClose, revision, onBackupChang
   const [feedback, setFeedback] = useState<{ error: boolean; message: string }>();
 
   // Load the extended catalog when registering, or when some game still needs a catalog cover.
+  // A Steam-catalog game's save paths live only in the extended catalog, so its page loads it too.
   const needsCatalog =
-    library.state === 'ready' && library.games.some((g) => !g.cover && !g.catalogId && !findCatalogId(g.name));
+    library.state === 'ready' &&
+    library.games.some(
+      (g) => (!g.cover && !g.catalogId && !findCatalogId(g.name)) || (g.id === selectedId && g.catalogId?.startsWith('steam-')),
+    );
   const { index, loading: catalogLoading, error: catalogError } = useCatalog(registering || needsCatalog);
   const matchedId = findCatalogId(name, index);
   const suggestions = registering ? suggestCovers(name, index) : [];
@@ -143,6 +159,13 @@ export function Library({ selectedId, onSelect, onClose, revision, onBackupChang
     window.requestAnimationFrame(() => document.getElementById('game-name')?.focus());
   }
 
+  useEffect(() => {
+    if (!catalogRequest || library.state !== 'ready') return;
+    chooseFromCatalog(catalogRequest);
+    onCatalogRequestHandled?.();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [catalogRequest, library.state]);
+
   if (library.state === 'loading') {
     return (
       <p className="panel" role="status">
@@ -181,6 +204,7 @@ export function Library({ selectedId, onSelect, onClose, revision, onBackupChang
           key={selected.id}
           game={selected}
           catalogId={selected.catalogId ?? findCatalogId(selected.name, index)}
+          saveLocations={index.games.find((g) => g.id === (selected.catalogId ?? findCatalogId(selected.name, index)))?.windows?.locations}
           revision={revision}
           onBack={() => {
             setFeedback(undefined);
@@ -288,12 +312,13 @@ export function Library({ selectedId, onSelect, onClose, revision, onBackupChang
             </section>
 
             {catalogGame && (
-              <CatalogSavePaths
-                key={catalogGame.id}
-                game={catalogGame}
-                disabled={busy}
-                onUseFolder={(folder) => void register(undefined, folder)}
-              />
+              <SaveSuggestions key={catalogGame.id}>
+                <CatalogSavePaths
+                  game={catalogGame}
+                  disabled={busy}
+                  onUseFolder={(folder) => void register(undefined, folder)}
+                />
+              </SaveSuggestions>
             )}
 
             <p>
@@ -386,7 +411,6 @@ export function Library({ selectedId, onSelect, onClose, revision, onBackupChang
         </ul>
       )}
 
-      <CatalogDiscovery onChoose={chooseFromCatalog} disabled={busy} />
     </>
   );
 }

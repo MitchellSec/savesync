@@ -9,11 +9,14 @@ const PAGE_SIZE = 24;
 interface CatalogDiscoveryProps {
   onChoose: (game: CatalogGame) => void;
   disabled: boolean;
+  /** Shown as its own page (the settings tab): always open, without the fold-away bar. */
+  embedded?: boolean;
 }
 
-/** Collapsible "Encontrar jogos e saves" panel: browse the catalog and its save paths. */
-export function CatalogDiscovery({ onChoose, disabled }: CatalogDiscoveryProps) {
-  const [open, setOpen] = useState(false);
+/** "Encontrar jogos e saves": browse the catalog and its save paths. */
+export function CatalogDiscovery({ onChoose, disabled, embedded = false }: CatalogDiscoveryProps) {
+  const [folded, setOpen] = useState(false);
+  const open = embedded || folded;
   const [query, setQuery] = useState('');
   const [selectedId, setSelectedId] = useState<string>();
   const [page, setPage] = useState(0);
@@ -57,16 +60,18 @@ export function CatalogDiscovery({ onChoose, disabled }: CatalogDiscoveryProps) 
           <h2 id="discovery-heading">Encontrar jogos e saves</h2>
           <p>Pesquise um título e consulte os caminhos de saves disponíveis.</p>
         </div>
-        <button
-          className="secondary-button"
-          type="button"
-          aria-expanded={open}
-          aria-controls="discovery-content"
-          onClick={() => setOpen((v) => !v)}
-        >
-          {open ? 'Fechar busca' : 'Abrir catálogo'}
-          <ChevronDown size={16} aria-hidden="true" />
-        </button>
+        {!embedded && (
+          <button
+            className="secondary-button"
+            type="button"
+            aria-expanded={open}
+            aria-controls="discovery-content"
+            onClick={() => setOpen((v) => !v)}
+          >
+            {open ? 'Fechar busca' : 'Abrir catálogo'}
+            <ChevronDown size={16} aria-hidden="true" />
+          </button>
+        )}
       </div>
 
       <div id="discovery-content" className="panel" hidden={!open}>
@@ -86,7 +91,7 @@ export function CatalogDiscovery({ onChoose, disabled }: CatalogDiscoveryProps) 
           />
           {loading && <p role="status">Carregando o catálogo ampliado…</p>}
           {error && (
-            <p role="alert">O catálogo ampliado está indisponível. Feche e abra a busca para tentar novamente.</p>
+            <p role="alert">O catálogo ampliado está indisponível. Recarregue a página para tentar novamente.</p>
           )}
           {results.length === 0 && !loading && (
             <p role="status">Nenhum resultado. Você ainda pode cadastrar o jogo manualmente.</p>
