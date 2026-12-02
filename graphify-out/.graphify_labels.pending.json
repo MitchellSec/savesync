@@ -1,15 +1,8 @@
 {
-  "1": "GamePage.tsx",
+  "1": "GridBackground",
   "9": "Design System: SaveSync",
-  "13": "Library.tsx",
-  "14": "CatalogSavePaths.tsx",
-  "15": "db.ts",
   "16": "types.d.ts",
-  "17": "BackupHistory.tsx",
-  "18": "catalog.ts",
-  "19": "BarcodeWordmark",
+  "18": "react",
   "20": "DataField",
-  "21": "CoverPicker",
-  "22": "BackupMeta",
-  "23": "CatalogGame"
+  "21": "CoverPicker"
 }

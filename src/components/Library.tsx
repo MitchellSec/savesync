@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
-import { FolderOpen, Plus, X } from 'lucide-react';
+import { FileArchive, FolderOpen, Plus, X } from 'lucide-react';
 import type { BackupMeta, Game } from '../lib/db';
 import { addGame, listGames, setGameCover } from '../lib/games';
 import { backupErrorMessage, listBackups, registerGameWithBackup } from '../lib/backups';
@@ -50,6 +50,7 @@ export function Library({
   onCatalogRequestHandled,
 }: LibraryProps) {
   const folderInput = useRef<HTMLInputElement>(null);
+  const zipInput = useRef<HTMLInputElement>(null);
   const [library, setLibrary] = useState<LibraryState>({ state: 'loading' });
   const [reloadKey, setReloadKey] = useState(0);
   const [registering, setRegistering] = useState(false);
@@ -105,7 +106,10 @@ export function Library({
   }, [revision]);
 
   /** Registers a game; with a detected folder it also creates the first backup. */
-  async function register(fromCatalog?: CatalogGame, folder?: DetectedFolder | { path?: undefined; files: File[] }) {
+  async function register(
+    fromCatalog?: CatalogGame,
+    folder?: DetectedFolder | { path?: undefined; files: File[]; archive?: boolean },
+  ) {
     const gameName = fromCatalog?.name ?? name.trim();
     if (library.state !== 'ready' || !gameName || saving || coverBusy) return;
     setSaving(true);
@@ -113,7 +117,13 @@ export function Library({
     try {
       const catalogId = fromCatalog?.id ?? chosenCatalogId ?? matchedId ?? (folder?.path ? catalogGame?.id : undefined);
       const withBackup =
-        folder && (await registerGameWithBackup(gameName, folder.files, { cover, catalogId, selectedFolder: folder.path }));
+        folder &&
+        (await registerGameWithBackup(gameName, folder.files, {
+          cover,
+          catalogId,
+          selectedFolder: folder.path,
+          archive: 'archive' in folder && folder.archive,
+        }));
       const game = withBackup ? withBackup.game : await addGame(gameName, catalogId, cover);
       setLibrary((s) => (s.state === 'ready' ? { state: 'ready', games: sortByName([...s.games, game]) } : s));
       if (withBackup) onBackupChanged();
@@ -329,7 +339,7 @@ export function Library({
 
             <p>
               {supportsFolderInput
-                ? 'Escolha a subpasta que contém os saves. O SaveSync guarda uma cópia em ZIP.'
+                ? 'Escolha a subpasta que contém os saves. O SaveSync guarda uma cópia em ZIP. Se você já tem um ZIP dos saves, use "Já tenho um ZIP".'
                 : 'Cadastre o jogo e selecione o save ou um ZIP na ficha dele.'}
             </p>
             <CoverPicker cover={cover} disabled={saving} onChange={(next) => setCover(next ?? undefined)} onBusy={setCoverBusy} />
@@ -350,10 +360,26 @@ export function Library({
               />
             )}
 
+            <input
+              type="file"
+              ref={zipInput}
+              accept=".zip,application/zip,application/x-zip-compressed"
+              hidden
+              onChange={(e) => {
+                const files = Array.from(e.currentTarget.files ?? []);
+                e.currentTarget.value = '';
+                if (files.length) void register(undefined, { files, archive: true });
+              }}
+            />
+
             <div className="form-controls">
               <button className="primary-button" type="submit" disabled={!name.trim() || busy}>
                 <FolderOpen size={17} aria-hidden="true" />
                 {saving ? 'Salvando…' : supportsFolderInput ? 'Selecionar pasta e criar ZIP' : 'Cadastrar jogo'}
+              </button>
+              <button type="button" className="secondary-button" disabled={!name.trim() || busy} onClick={() => zipInput.current?.click()}>
+                <FileArchive size={17} aria-hidden="true" />
+                Já tenho um ZIP
               </button>
               {supportsFolderInput && (
                 <button type="button" className="secondary-button" disabled={!name.trim() || busy} onClick={() => void register()}>

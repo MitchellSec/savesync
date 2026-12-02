@@ -78,9 +78,9 @@
     "semantic_hash": ""
   },
   "src/components/Library.tsx": {
-    "mtime": 1796167699.3977344,
-    "seen": 1796167866.21909,
-    "ast_hash": "f3f1c6b4d186a0757b78b0bc8403c6ff",
+    "mtime": 1796173313.3201027,
+    "seen": 1796173363.495993,
+    "ast_hash": "8d14684a8d6b5d602073e77089d93d0e",
     "semantic_hash": ""
   },
   "src/components/RetentionControls.tsx": {
@@ -126,10 +126,10 @@
     "semantic_hash": "b935d54ee7b55be3c4cd94d34e81d8ec"
   },
   "src/lib/backups.ts": {
-    "mtime": 1796138557.3920348,
-    "seen": 1796138937.596195,
-    "ast_hash": "72e3ccab33e59033c19d298614c51756",
-    "semantic_hash": "72e3ccab33e59033c19d298614c51756"
+    "mtime": 1796168356.2371325,
+    "seen": 1796173363.4991174,
+    "ast_hash": "cfb464b84b6adf028b342f7450e5761b",
+    "semantic_hash": ""
   },
   "src/lib/catalog.ts": {
     "mtime": 1796128063.77182,
@@ -2451,6 +2451,48 @@
     "mtime": 1796167680.91379,
     "seen": 1796167866.218092,
     "ast_hash": "87f5fa8269c1e02a266bd825d0cdfdf5",
+    "semantic_hash": ""
+  },
+  "linkedin/post.txt": {
+    "mtime": 1796168185.67516,
+    "seen": 1796173363.506193,
+    "ast_hash": "95db104892c15b4c6d7e1942f6c2858a",
+    "semantic_hash": ""
+  },
+  "linkedin/previa.html": {
+    "mtime": 1796168139.6424801,
+    "seen": 1796173363.506193,
+    "ast_hash": "9d7a7b886c876540277f224d7394b844",
+    "semantic_hash": ""
+  },
+  "linkedin/1-biblioteca.png": {
+    "mtime": 1796168096.0740883,
+    "seen": 1796173363.506193,
+    "ast_hash": "17d9200ccc58251909c9d516fd4fdc15",
+    "semantic_hash": ""
+  },
+  "linkedin/2-pagina-do-jogo.png": {
+    "mtime": 1796168096.122347,
+    "seen": 1796173363.506193,
+    "ast_hash": "2fcfebdd36fabc4017e00bd25220c115",
+    "semantic_hash": ""
+  },
+  "linkedin/3-catalogo.png": {
+    "mtime": 1796168096.1673257,
+    "seen": 1796173363.506193,
+    "ast_hash": "169abd386d0de58857097ff5d800f219",
+    "semantic_hash": ""
+  },
+  "linkedin/4-login.png": {
+    "mtime": 1796168096.2113366,
+    "seen": 1796173363.506193,
+    "ast_hash": "ccb02df9221fb7720db44f013ecedf64",
+    "semantic_hash": ""
+  },
+  "linkedin/5-celular.png": {
+    "mtime": 1796168096.2575462,
+    "seen": 1796173363.506193,
+    "ast_hash": "6553038fb2e463b509f944fb6d319baf",
     "semantic_hash": ""
   },
   "package-lock.json": {

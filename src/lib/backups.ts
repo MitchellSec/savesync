@@ -109,14 +109,25 @@ async function buildBackup(
   };
 }
 
-/** Registers a new game and stores its first backup in one transaction. */
+/** True when the file is a ZIP archive (checks the extension and the "PK" signature). */
+export async function isZipFile(file: File): Promise<boolean> {
+  if (!/\.zip$/i.test(file.name) || file.size < 4) return false;
+  const head = new Uint8Array(await file.slice(0, 4).arrayBuffer());
+  return head[0] === 0x50 && head[1] === 0x4b && [3, 5, 7].includes(head[2]) && head[3] === head[2] + 1;
+}
+
+/**
+ * Registers a new game and stores its first backup in one transaction.
+ * With `archive`, `files` is a single ZIP the player already has, stored as is.
+ */
 export async function registerGameWithBackup(
   name: string,
   files: File[],
-  { cover, catalogId, selectedFolder }: { cover?: Blob; catalogId?: string; selectedFolder?: string },
+  { cover, catalogId, selectedFolder, archive }: { cover?: Blob; catalogId?: string; selectedFolder?: string; archive?: boolean },
 ): Promise<{ game: StoredGame; backup: BackupMeta }> {
+  if (archive && (files.length !== 1 || !(await isZipFile(files[0])))) throw 'backup-not-zip';
   const game = newGame(name, cover, catalogId);
-  const backup = await buildBackup(game, files, true, selectedFolder);
+  const backup = await buildBackup(game, files, !archive, selectedFolder);
   game.saveRoot = backup.fileName!.slice(0, -4);
   await withTransaction('readwrite', (tx) =>
     Promise.all([
@@ -310,6 +321,8 @@ export function backupErrorMessage(error: unknown): string {
       return 'Escolha um destino fora das pastas de saves e dos dados do aplicativo.';
     case 'backup-unsafe-entry':
       return 'O backup encontrou arquivos com nomes duplicados, inválidos ou não permitidos.';
+    case 'backup-not-zip':
+      return 'Esse arquivo não é um ZIP válido. Escolha um arquivo .zip ou a pasta de saves.';
     case 'backup-limit':
       return 'Selecione até 512 arquivos e 64 MB no total.';
     case 'backup-empty':
