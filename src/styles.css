@@ -1545,3 +1545,14 @@ input {
 .no-account-notice p[role="alert"] {
   color: #ffc47a;
 }
+.registration-custom {
+  margin: 1rem 0;
+}
+.registration-custom h3 {
+  font-size: 0.9rem;
+  font-weight: 620;
+}
+.registration-custom > p {
+  margin-block: 0.25rem 0.75rem;
+  color: var(--muted);
+}

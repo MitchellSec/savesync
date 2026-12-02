@@ -57,6 +57,8 @@ export function Library({
   const [backups, setBackups] = useState<BackupMeta[]>();
   const [name, setName] = useState('');
   const [chosenCatalogId, setChosenCatalogId] = useState<string>();
+  /** Own game: the player sets name and cover, nothing comes from the catalog. */
+  const [custom, setCustom] = useState(false);
   const [cover, setCover] = useState<Blob>();
   const [coverBusy, setCoverBusy] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -72,8 +74,9 @@ export function Library({
   const { index, loading: catalogLoading, error: catalogError } = useCatalog(registering || needsCatalog);
   const matchedId = findCatalogId(name, index);
   const suggestions = registering ? suggestCovers(name, index) : [];
-  const catalogGame =
-    index.games.find((g) => g.id === (chosenCatalogId ?? matchedId)) ??
+  const catalogGame = custom
+    ? undefined
+    : index.games.find((g) => g.id === (chosenCatalogId ?? matchedId)) ??
     (name.trim() && suggestions.length === 1 ? suggestions[0] : undefined);
   const busy = saving || coverBusy;
 
@@ -115,7 +118,9 @@ export function Library({
     setSaving(true);
     setFeedback(undefined);
     try {
-      const catalogId = fromCatalog?.id ?? chosenCatalogId ?? matchedId ?? (folder?.path ? catalogGame?.id : undefined);
+      const catalogId = custom
+        ? undefined
+        : (fromCatalog?.id ?? chosenCatalogId ?? matchedId ?? (folder?.path ? catalogGame?.id : undefined));
       const withBackup =
         folder &&
         (await registerGameWithBackup(gameName, folder.files, {
@@ -131,6 +136,7 @@ export function Library({
       setName('');
       setChosenCatalogId(undefined);
       setCover(undefined);
+      setCustom(false);
       setRegistering(false);
       setFeedback({
         error: false,
@@ -168,6 +174,7 @@ export function Library({
     if (saving || coverBusy) return;
     setName(game.name);
     setChosenCatalogId(game.id);
+    setCustom(false);
     setCover(undefined);
     setFeedback(undefined);
     setRegistering(true);
@@ -269,7 +276,7 @@ export function Library({
       {registering && (
         <section className="panel register-panel" aria-labelledby="register-heading">
           <div className="panel-heading">
-            <h2 id="register-heading">Cadastrar jogo</h2>
+            <h2 id="register-heading">{custom ? 'Cadastrar jogo próprio' : 'Cadastrar jogo'}</h2>
             <button
               className="icon-button"
               aria-label="Fechar cadastro"
@@ -277,6 +284,7 @@ export function Library({
               disabled={busy}
               onClick={() => {
                 setRegistering(false);
+                setCustom(false);
                 setCover(undefined);
                 setFeedback(undefined);
               }}
@@ -300,6 +308,16 @@ export function Library({
               }}
             />
 
+            {custom ? (
+              <section className="registration-custom" aria-labelledby="registration-custom-cover">
+                <h3 id="registration-custom-cover">Capa</h3>
+                <p>Escolha uma imagem do seu computador (JPG, PNG ou WebP). Sem capa, o jogo aparece com um ícone.</p>
+                <CoverPicker cover={cover} disabled={saving} onChange={(next) => setCover(next ?? undefined)} onBusy={setCoverBusy} />
+                <button type="button" className="secondary-button mt-4" disabled={busy} onClick={() => setCustom(false)}>
+                  Voltar para as capas do catálogo
+                </button>
+              </section>
+            ) : (
             <section className="registration-catalog" aria-labelledby="registration-covers">
               <h3 id="registration-covers">{name.trim() ? 'Capas do catálogo' : 'Capas populares'}</h3>
               {suggestions.length > 0 && (
@@ -325,7 +343,19 @@ export function Library({
               {!suggestions.length && !catalogLoading && !catalogError && (
                 <p>Nenhuma capa encontrada. Você pode adicionar uma imagem própria.</p>
               )}
+              <button
+                type="button"
+                className="secondary-button mt-4"
+                disabled={busy}
+                onClick={() => {
+                  setCustom(true);
+                  setChosenCatalogId(undefined);
+                }}
+              >
+                Meu jogo não está no catálogo: cadastrar com nome e capa próprios
+              </button>
             </section>
+            )}
 
             {catalogGame && (
               <SaveSuggestions key={catalogGame.id}>
@@ -342,7 +372,9 @@ export function Library({
                 ? 'Escolha a subpasta que contém os saves. O SaveSync guarda uma cópia em ZIP. Se você já tem um ZIP dos saves, use "Já tenho um ZIP".'
                 : 'Cadastre o jogo e selecione o save ou um ZIP na ficha dele.'}
             </p>
-            <CoverPicker cover={cover} disabled={saving} onChange={(next) => setCover(next ?? undefined)} onBusy={setCoverBusy} />
+            {!custom && (
+              <CoverPicker cover={cover} disabled={saving} onChange={(next) => setCover(next ?? undefined)} onBusy={setCoverBusy} />
+            )}
 
             {supportsFolderInput && (
               <input
